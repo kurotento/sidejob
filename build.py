@@ -336,6 +336,7 @@ def main():
                 import agete
                 if agete.is_day(agete.tomorrow(day)):
                     agete.prepare(results, agete.tomorrow(day), cfg["base_url"])
+                agete.prepare_extra(agete.tomorrow(day), budget, cats)  # 2本目・3本目のあげてけ（毎日）
             except Exception as ex:  # noqa: BLE001
                 print(f"[agete] 準備に失敗: {ex}", file=sys.stderr)
             videos = shorts.build(cfg, results, budget, cats, day, OUT_DIR, slog)

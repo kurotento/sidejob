@@ -1522,20 +1522,26 @@ def topics(cfg, results, budget, fcats, day):
     t = t or theme_topic(cfg, fcats, day, results)  # 曜日ごとのテーマ（推し活・猫・ふるさと納税クイズなど）
     if t:
         out.append(t)
-    xt = xmas_theme(day)
+    a2 = agete.topic(cfg, day, agete.slot2(day))  # 2本目：あげてけ型（1000円台／怪物級を日替わり。11/29〜）
+    if a2:
+        out.append(a2)
+    xt = xmas_theme(day) if not a2 else None
     xv = theme_topic(cfg, fcats, day, results, th=xt) if xt else None  # クリスマス前は1000円台の枠の代わりに
     if xv:
         out.append(xv)
-    picks = pick3(budget or [], base, lambda f: 1000 <= f["price"] < 2000) if not xv else []  # 最新の値段でも1000円台のものだけ
+    picks = pick3(budget or [], base, lambda f: 1000 <= f["price"] < 2000) if not (xv or a2) else []  # 最新の値段でも1000円台のものだけ
     if len(picks) == 3:
         out.append(dict(key="budget", theme="red", title="1000円台・送料無料\n売れ筋TOP3", tag="1000円台", label="",
                         items=[(it, "送料無料") for it in picks],
                         what="楽天で今売れている、1000円台で送料無料の商品",
                         fact=lambda it: f"送料無料で{price_say(it)}"))
-    ft = furusato_topic(cfg, fcats, day) if fcats else None  # ふるさと納税は問いかけのある型を日替わりで（TOP3は作れないときだけ）
+    a3 = agete.topic(cfg, day, "furu")  # 3本目：ふるさと納税もあげてけ型（11/29〜）。口コミが揃わない日は今までの型
+    if a3:
+        out.append(a3)
+    ft = furusato_topic(cfg, fcats, day) if fcats and not a3 else None  # ふるさと納税は問いかけのある型を日替わりで（TOP3は作れないときだけ）
     if ft:
         out.append(ft)
-    elif fcats:
+    elif fcats and not a3:
         k = dt.date.fromisoformat(day).toordinal() % len(fcats)
         c = fcats[k]
         fpicks = pick3(c["items"], base)

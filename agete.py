@@ -14,11 +14,32 @@ import random
 from pathlib import Path
 
 DIR = Path(__file__).resolve().parent / "data" / "agete"
-N = 6  # 第6位から第1位まで
+N = 7  # 第7位から第1位まで（11/29 伸びている型に合わせて7商品）
 CAND = 9  # Muse に口コミを頼む候補の数。口コミが取れた商品だけ動画に出す（11/18 黒さま「口コミがない商品は除外」）
 MIN_ITEMS = 5  # 口コミが取れた商品がこれより少ない日は、あげてけをやめて曜日のテーマにする
 BUBBLE_COLORS = [(230, 40, 60), (40, 170, 70), (40, 90, 220)]
 MAX_SEC = 60  # 動画全体の長さの上限。超える日は下の順位から吹き出しを減らす（1商品1つまで）
+TEMPO = 1.25  # 口コミも声で読むので、声を少し速める（11/29 黒さま「無音になるより読んだ方がいい」）
+# 2本目・3本目もあげてけ型に（11/29 黒さま「組み込んで」）。2本目は日替わりで budget／monster、3本目は furu
+EXTRA = 9  # 枠ごとに Muse に口コミを頼む候補の数
+
+
+def slot2(day):
+    return "budget" if dt.date.fromisoformat(day).toordinal() % 2 == 0 else "monster"
+
+
+def man(n):
+    """レビュー件数を見出し用に丸める（23,456 → 2万、3,456 → 3000）."""
+    return f"{n // 10000}万" if n >= 10000 else f"{n // 1000 * 1000}"
+
+
+HEAD = {  # 見出し（上の赤い1行、下の大きな2行）
+    "main": ("楽天で買ってよかった", "神商品\nあげてけ"),
+    "fuku": ("楽天で買ってよかった", "福袋\nあげてけ"),
+    "budget": ("楽天でレビュー{rv}件超え", "1000円台の\n神商品{n}選"),
+    "monster": ("楽天でレビュー{rv}件超え", "怪物級の\n神商品{n}選"),
+    "furu": ("ふるさと納税で", "得しかない\n返礼品{n}選"),
+}
 
 
 def read_sec(txt):
@@ -32,14 +53,69 @@ def item_page(it):
     return f"https://item.rakuten.co.jp/{shop}/{iid}/"
 
 
+def _pick(pool, used, n):
+    from itemfilter import similar
+    picks = []
+    for it in pool:
+        if it["code"] in used or any(similar(it, o) for o in picks):
+            continue
+        picks.append(it)
+        if len(picks) == n:
+            break
+    return picks
+
+
+def prepare_extra(day, budget, fcats):
+    """2本目（1000円台／レビューの多い怪物級）と3本目（ふるさと納税）の候補を data/agete/<day>.json に足す.
+
+    items に group を付ける（無いものは main）。Muse には全部まとめて口コミを頼む（tools/agete_muse.py）。"""
+    from itemfilter import excluded
+    DIR.mkdir(parents=True, exist_ok=True)
+    path = DIR / f"{day}.json"
+    data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"day": day, "items": []}
+    have = {x.get("group", "main") for x in data["items"]}
+    used = {x["code"] for x in data["items"]}
+    for p in sorted(DIR.glob("20*.json"))[-15:]:  # 2週間は同じ商品を出さない
+        if not p.stem.endswith("reviews") and p != path:
+            used |= {x["code"] for x in json.loads(p.read_text(encoding="utf-8")).get("items", [])}
+
+    def ok(it):
+        return it.get("image") and (it.get("rating") or 0) >= 4.2 and not excluded(it)
+
+    added = False
+    g = slot2(day)
+    if g not in have:
+        if g == "budget":
+            pool = [it for it in (budget or []) if 1000 <= it.get("price", 0) < 2000 and it.get("reviews", 0) >= 300 and ok(it)]
+        else:
+            pool = [it for it in (budget or []) if it.get("reviews", 0) >= 3000 and ok(it)]
+        pool.sort(key=lambda x: -x.get("reviews", 0))
+        picks = _pick(pool, used, EXTRA)
+        if len(picks) >= MIN_ITEMS:
+            data["items"] += [{**it, "group": g, "page": item_page(it)} for it in picks]
+            used |= {x["code"] for x in picks}
+            added = True
+    if "furu" not in have and fcats:
+        pool = [it for c in fcats for it in c.get("items", []) if it.get("reviews", 0) >= 50 and ok(it)]
+        pool.sort(key=lambda x: -x.get("reviews", 0))
+        picks = _pick(pool, used, EXTRA)
+        if len(picks) >= MIN_ITEMS:
+            data["items"] += [{**it, "group": "furu", "page": item_page(it)} for it in picks]
+            added = True
+    if added:
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8")
+    return data
+
+
 def prepare(results, day, base_url):
     """day（明日）の「あげてけ」の商品を、今日のランキングから選んで data/agete/<day>.json に置く."""
     from itemfilter import excluded, similar
     DIR.mkdir(parents=True, exist_ok=True)
     path = DIR / f"{day}.json"
-    if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
-    used = set()
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    if old and any(x.get("group", "main") == "main" for x in old["items"]):
+        return old
+    used = {x["code"] for x in old["items"]} if old else set()
     for p in sorted(DIR.glob("20*.json"))[-14:]:  # 2週間は同じ商品を出さない
         if not p.stem.endswith("reviews"):
             used |= {x["code"] for x in json.loads(p.read_text(encoding="utf-8")).get("items", [])}
@@ -66,12 +142,12 @@ def prepare(results, day, base_url):
             break
     if len(picks) < N:
         return None
-    data = {"day": day, "fuku": fuku, "items": [{**it, "page": item_page(it)} for it in picks]}
+    data = {"day": day, "fuku": fuku, "items": [{**it, "page": item_page(it)} for it in picks] + (old["items"] if old else [])}
     path.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8")
     return data
 
 
-def topic(cfg, day):
+def topic(cfg, day, group="main"):
     """今日の「あげてけ」の回（前の日に準備した商品で）。作れないときは None."""
     from shorts import latest, short_name
     path = DIR / f"{day}.json"
@@ -81,10 +157,12 @@ def topic(cfg, day):
     rv_path = DIR / f"{day}_reviews.json"
     reviews = json.loads(rv_path.read_text(encoding="utf-8")) if rv_path.exists() else {}
     def voices(it):
-        return [s.strip() for s in reviews.get(it["code"], []) if 4 <= len(s.strip()) <= 34][:3]
+        return [s.strip() for s in reviews.get(it["code"], []) if 4 <= len(s.strip()) <= 34 and "。" not in s.strip()[:-1]][:3]
 
     items = []
     for it in data["items"]:
+        if it.get("group", "main") != group:
+            continue
         if not voices(it):  # 口コミの吹き出しが出せない商品は出さない（口コミを紹介するのがこの枠の売り）
             continue
         f = latest(it, cfg["base_url"])  # 売り切れは外し、値段は最新に
@@ -94,14 +172,24 @@ def topic(cfg, day):
         return None
     items = list(reversed(items[:N]))  # 最下位（レビューの少ないほう）から1位の順に並べる
     bubbles = {it["code"]: voices(it) for it in items}
-    return dict(key="agete", kind="agete", theme="red", title="楽天で買ってよかった\n神商品あげてけ", tag="楽天購入品", label="楽天の価格",
+    g = "fuku" if group == "main" and data.get("fuku") else group
+    l1, l2 = HEAD[g]
+    l1 = l1.format(rv=man(min(it.get("reviews", 0) for it in items)), n=len(items))
+    l2 = l2.format(n=len(items))
+    furu = group == "furu"
+    what = {"main": "楽天で買ってよかった神商品", "fuku": "楽天で買ってよかった福袋", "budget": "楽天の1000円台の神商品",
+            "monster": "楽天でレビューの多い怪物級の神商品", "furu": "楽天ふるさと納税で得しかない返礼品"}[g]
+    return dict(key="agete" if group == "main" else f"agete-{group}", kind="agete", group=g, fuku=g == "fuku",
+                theme="green" if furu else "red", title=f"{l1}\n{l2.replace(chr(10), '')}", l1=l1, l2=l2,
+                tag="ふるさと納税" if furu else ("1000円台" if g == "budget" else "楽天購入品"),
+                label="寄付額" if furu else "楽天の価格",
                 items=[(it, f"第{len(items) - i}位") for i, it in enumerate(items)],
                 labels={i + 1: f"第{len(items) - i}位" for i in range(len(items))},
                 bubbles=bubbles, has_reviews=bool(reviews),
-                what="楽天で買ってよかった神商品", order="countdown",
+                what=what, order="countdown",
                 fact=lambda it: f"{it['price']:,}円",
-                lead="楽天で買ってよかった神商品｜レビューの多い人気どころ",
-                tags="#楽天購入品 #買ってよかった #楽天市場 #神商品 #PR",
+                lead=f"{what}｜レビューの多い人気どころ",
+                tags=("#ふるさと納税 #楽天ふるさと納税 #返礼品 #PR" if furu else "#楽天購入品 #買ってよかった #楽天市場 #神商品 #PR"),
                 short=lambda it: short_name(it["name"], 22))
 
 
@@ -129,7 +217,7 @@ def _bubble(d, font, text, x, y, w, color):
     return h
 
 
-def item_frames(it, rank, bubbles, dur, out, seed=0):
+def item_frames(it, rank, bubbles, dur, out, seed=0, appear=None):
     from PIL import ImageDraw
     from shorts import FPS, H, W, fetch_image, font, pr_badge, short_name, wrap_cut
     pic = fetch_image(it.get("image"))
@@ -138,10 +226,11 @@ def item_frames(it, rank, bubbles, dur, out, seed=0):
     cols = BUBBLE_COLORS[:]
     rnd.shuffle(cols)
     out.mkdir(parents=True, exist_ok=True)
-    appear, at = [], 0.5  # 前の吹き出しを読み終えたら次を出す
-    for txt in bubbles:
-        appear.append(at)
-        at += read_sec(txt)
+    if appear is None:  # 前の吹き出しを読み終えたら次を出す（声で読むときは、読み始めの時刻を渡す）
+        appear, at = [], 0.5
+        for txt in bubbles:
+            appear.append(at)
+            at += read_sec(txt)
     # 商品名は1行で画面の幅に収める（11/20 黒さま「商品名が見切れてる」）。字を小さくしても入らなければ言葉の切れ目で「…」
     d = ImageDraw.Draw(bg.copy())
     name, nsize = short_name(it["name"], 40), 54
@@ -172,32 +261,32 @@ def item_frames(it, rank, bubbles, dur, out, seed=0):
 
 
 def title_frames(t, dur, out):
-    """最初の画面：6つの商品写真を敷き詰めて暗くし、大きな見出し."""
-    from PIL import Image, ImageDraw, ImageEnhance
-    from shorts import FPS, H, W, fetch_image, font, pr_badge
-    canvas = Image.new("RGB", (W, H), (15, 15, 25))
-    pics = [fetch_image(it.get("image")) for it, _ in t["items"]]
-    cw, ch = W // 2, H // 3
-    for i, p in enumerate(pics[:6]):
-        if p:
-            s = max(cw / p.width, ch / p.height)
-            q = p.convert("RGB").resize((int(p.width * s) + 1, int(p.height * s) + 1)).crop((0, 0, cw, ch))
-            canvas.paste(q, ((i % 2) * cw, (i // 2) * ch))
-    canvas = ImageEnhance.Brightness(canvas).enhance(0.35)
+    """最初の画面：黄色の地に、数字の入った大きな見出し。少しあとに「保存必須」（11/29 伸びている型に合わせて）."""
+    from PIL import Image, ImageDraw
+    from shorts import FPS, H, W, font, pr_badge
     out.mkdir(parents=True, exist_ok=True)
+    lines = t["l2"].split("\n")
+    d0 = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    s1 = 92
+    while s1 > 50 and d0.textlength(t["l1"], font=font(s1)) > W - 120:
+        s1 -= 4
+    s2 = 190
+    while s2 > 90 and max(d0.textlength(x, font=font(s2)) for x in lines) > W - 120:
+        s2 -= 6
     for f in range(int(dur * FPS)):
         tt = f / FPS
-        img = canvas.copy()
+        img = Image.new("RGB", (W, H), (255, 236, 70))
         d = ImageDraw.Draw(img)
-        s = 1.0 + 0.3 * max(0.0, 1 - tt / 0.2)
-        d.text((W // 2, 760), "楽天で買ってよかった", font=font(int(88 * s)), fill=(255, 255, 255), anchor="mm",
-               stroke_width=9, stroke_fill=(0, 0, 0))
-        d.text((W // 2, 920), "福袋あげてけ" if t.get("fuku") else "神商品あげてけ", font=font(int(130 * s)), fill=(255, 225, 60), anchor="mm",
-               stroke_width=12, stroke_fill=(0, 0, 0))
-        d.text((W // 2, 1080), "第6位から発表", font=font(64), fill=(255, 255, 255), anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+        k = 1 + 0.08 * max(0.0, 1 - tt / 0.2)
+        d.text((W // 2, 560), t["l1"], font=font(int(s1 * k)), fill=(220, 20, 40), anchor="mm", stroke_width=10, stroke_fill=(255, 255, 255))
+        for i, ln in enumerate(lines):
+            d.text((W // 2, 800 + i * 230), ln, font=font(int(s2 * k)), fill=(20, 20, 20), anchor="mm",
+                   stroke_width=14, stroke_fill=(255, 255, 255))
+        if tt > 1.6:
+            d.text((W // 2, 1420), "保存必須", font=font(110), fill=(255, 255, 255), anchor="mm", stroke_width=10, stroke_fill=(220, 20, 40))
         pr_badge(d)
         img.save(out / f"f{f:04d}.jpg", quality=88)
-    return [("whoosh", 0.0)]
+    return [("whoosh", 0.0), ("pop", 1.6)]
 
 
 def end_frames(dur, out):
@@ -216,35 +305,63 @@ def end_frames(dur, out):
     return [("pop", 0.1)]
 
 
+def _say(text, spk, work, name):
+    """読み上げを TEMPO 倍に速めて work/name.wav に。秒を返す."""
+    import subprocess
+    from shorts import synth
+    raw = work / f"{name}_raw.wav"
+    sec = synth(text, spk, raw) / TEMPO
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={TEMPO}", str(work / f"{name}.wav")], check=True)
+    return sec
+
+
+def _join(wavs, out, gap=0.15):
+    import subprocess
+    pads = "".join(f"[{k}]apad=pad_dur={gap}[p{k}];" for k in range(len(wavs)))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + sum([["-i", str(w)] for w in wavs], [])
+                   + ["-filter_complex", pads + "".join(f"[p{k}]" for k in range(len(wavs))) + f"concat=n={len(wavs)}:v=0:a=1", str(out)],
+                   check=True)
+
+
 def slides(t, spk, work, reading):
-    """make_video_anim に渡す [(フレーム, 声, 秒, 効果音)]."""
-    from shorts import spoken_name, synth
-    out = []
+    """make_video_anim に渡す [(フレーム, 声, 秒, 効果音)]。商品名のあと、吹き出しの口コミも声で読む."""
+    from shorts import short_name, synth
+    l1, l2 = t["l1"], t["l2"].replace("\n", "")
     a = work / "a0.wav"
-    sec = synth(f"楽天で買ってよかった、{'福袋' if t.get('fuku') else '神商品'}あげてけ。第6位から発表します。", spk, a) + 0.3
+    sec = synth(f"{l1}、{l2}。これ保存しとかないと損なのだ。", spk, a) + 0.3
     head = (work / "a0", a, sec, title_frames(t, sec, work / "a0"))
     a9 = work / "a9.wav"
-    end_sec = synth("ほかにもあったら、コメントで教えてね。紹介した商品は、プロフィールのリンクからご覧ください。", spk, a9) + 0.4
+    end_sec = synth("ほかにもあったらコメントで教えてね。紹介した商品は、プロフィールのリンクから見られるのだ。", spk, a9) + 0.4
     n = len(t["items"])
-    voice, bub = {}, {}
-    for i, (it, label) in enumerate(t["items"]):
+    parts = {}  # rank -> [(wav, 秒)]  名前、口コミ1、口コミ2…
+    for i, (it, _) in enumerate(t["items"]):
         rank = n - i
-        voice[rank] = synth(f"第{rank}位、{spoken_name(it, reading)}。", spk, work / f"a{rank}.wav") + 0.4
-        bub[rank] = list(t["bubbles"][it["code"]])
+        ps = [(work / f"n{rank}.wav", _say(f"第{rank}位、{short_name(it['name'], 14)}。", spk, work, f"n{rank}"))]
+        for j, b in enumerate(t["bubbles"][it["code"]]):
+            ps.append((work / f"b{rank}_{j}.wav", _say(b + "。", spk, work, f"b{rank}_{j}")))
+        parts[rank] = ps
 
-    def item_sec(rank):
-        return max(voice[rank], 0.5 + sum(read_sec(s) for s in bub[rank]))
+    def item_sec(r):
+        return sum(s + 0.15 for _, s in parts[r]) + 0.25
 
-    while sec + end_sec + sum(item_sec(r) for r in bub) > MAX_SEC:  # 長すぎる日は、吹き出しの多い商品の下の順位から1つ減らす
-        r = max((r for r in bub if len(bub[r]) > 1), key=lambda r: (len(bub[r]), r), default=None)
+    while sec + end_sec + sum(item_sec(r) for r in parts) > MAX_SEC:  # 長すぎる日は、口コミの多い商品の下の順位から1つ減らす
+        r = max((r for r in parts if len(parts[r]) > 2), key=lambda r: (len(parts[r]), r), default=None)
         if r is None:
             break
-        bub[r].pop()
+        parts[r].pop()
     out = [head]
-    for i, (it, label) in enumerate(t["items"]):
+    for i, (it, _) in enumerate(t["items"]):
         rank = n - i
+        ps = parts[rank]
+        starts, at = [], 0.0
+        for _, s in ps:
+            starts.append(at)
+            at += s + 0.15
+        wav = work / f"a{rank}.wav"
+        _join([w for w, _ in ps], wav)
         s = item_sec(rank)
-        out.append((work / f"a{rank}", work / f"a{rank}.wav", s, item_frames(it, rank, bub[rank], s, work / f"a{rank}", seed=rank)))
+        bub = t["bubbles"][it["code"]][:len(ps) - 1]
+        out.append((work / f"a{rank}", wav, s, item_frames(it, rank, bub, s, work / f"a{rank}", seed=rank, appear=starts[1:])))
     out.append((work / "a9", a9, end_sec, end_frames(end_sec, work / "a9")))
     return out
 
