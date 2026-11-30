@@ -1,70 +1,44 @@
 {
- "day": "2026-11-29",
+ "day": "2026-11-30",
  "sale": [],
  "posts": [
   {
-   "kind": "risers",
+   "kind": "event",
    "time": "13:30",
-   "due": "2026-11-29T04:39:12.000Z",
-   "text": "楽天 #PR\n今これ急に売れてる📈\n1️⃣コラーゲンSPTスリーピングパック ポテンシャル… 4,000円（15位UP）\n2️⃣チェスト スリム ワイド 3段 4段 5段 ルー…（15位UP）\n3️⃣Ulike Air 10 Max 光美容器 69,800円（14位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#ポテンシャルクリーム #チェスト #光美容器",
-   "image": "https://kurotento.github.io/sidejob/social/2026-11-29-00-risers.png",
-   "codes": [
-    "veramoreofficial:10000154",
-    "e-kurashi:10007962",
-    "ulike-store:10000046"
-   ],
-   "scheduled": true
-  },
-  {
-   "kind": "single",
-   "time": "18:00",
-   "due": "2026-11-29T09:00:00.000Z",
-   "text": "楽天 #PR\nレビュー4,000件超えの定番\n\n元祖裏起毛 デニム フレアパンツ レギンスパンツ\n送料無料！（★4.1）\n穿くだけですっきりとしたシルエットが叶う、レディースのフレアパンツだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-darkangel-10036320.html\n#フレアパンツ",
-   "image": "https://kurotento.github.io/sidejob/social/2026-11-29-01-single.jpg",
-   "codes": [
-    "darkangel:10036320"
-   ],
-   "scheduled": true
-  },
-  {
-   "kind": "weekly",
-   "time": "11/29 19:10",
-   "due": "2026-11-29T09:50:30.000Z",
-   "text": "楽天 #PR\n保存版📌 今週の1000円台・送料無料 売れ筋TOP10\n買い回りの候補に使ってね\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #1000円台 #買い回り",
-   "image": "https://kurotento.github.io/sidejob/social/2026-11-29-weekly-budget.png",
-   "video": "",
-   "codes": [],
-   "scheduled": true
-  },
-  {
-   "kind": "video",
-   "time": "11/29 20:30",
-   "due": "2026-11-29T10:51:32.000Z",
-   "text": "楽天 #PR\n🎬1位は6,600円｜子どもの福袋 人気TOP3【11/29】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "due": "2026-11-30T04:28:30.000Z",
+   "text": "楽天 #PR\n今日は5と0のつく日！\n楽天カードで買う人はエントリーを忘れずに✍️\n（条件は楽天の公式ページで確認してね）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html",
    "image": "",
-   "video": "https://kurotento.github.io/sidejob/shorts/2026-11-29-fuku-kids.mp4",
-   "codes": [],
-   "scheduled": true
+   "codes": []
+  },
+  {
+   "kind": "risers",
+   "time": "18:00",
+   "due": "2026-11-30T08:16:53.000Z",
+   "text": "楽天 #PR\nランキング急上昇中のやつ\n1️⃣アタック抗菌EX つめかえ用 159… 6,171円（19位UP）\n2️⃣レコルト 自動調理ポット ラージ R… 19,800円（16位UP）\n3️⃣日本製 ホテルスタイルタオル ビッグ… 890円（15位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#つめかえ用 #レコルト #ホテルスタイルタオル",
+   "image": "https://kurotento.github.io/sidejob/social/2026-11-30-01-risers.png",
+   "codes": [
+    "rakuten24:11348602",
+    "roomy:10018139",
+    "toucher-home:10000264"
+   ]
   },
   {
    "kind": "alert",
-   "time": "11/29 21:00",
-   "due": "2026-11-29T11:47:41.000Z",
-   "text": "楽天 #PR\n収納・日用品の人気どころを楽天ROOMに集めてます📦\n寝る前のお買い物チェックにどうぞ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "time": "11/30 21:00",
+   "due": "2026-11-30T11:39:17.000Z",
+   "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   },
   {
-   "kind": "weekly",
-   "time": "11/29 21:10",
-   "due": "2026-11-29T12:30:35.000Z",
-   "text": "楽天 #PR\n保存版📌 ふるさと納税 寄付1万円以下の人気返礼品TOP10\nレビューの多い定番から選べるよ\n👇\nhttps://kurotento.github.io/sidejob/furusato/price.html\n#ふるさと納税 #楽天ふるさと納税 #返礼品",
-   "image": "https://kurotento.github.io/sidejob/social/2026-11-29-weekly-furusato.png",
-   "video": "",
-   "codes": [],
-   "scheduled": true
+   "kind": "video",
+   "time": "11/30 20:30",
+   "due": "2026-11-30T12:22:59.000Z",
+   "text": "楽天 #PR\n🎬楽天で買ってよかった 神商品あげてけ【11/30】\nらんくまが30秒で紹介するよ\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #買い回り",
+   "image": "",
+   "video": "https://kurotento.github.io/sidejob/shorts/2026-11-30-agete.mp4",
+   "codes": []
   }
  ]
 }

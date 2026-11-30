@@ -1,47 +1,48 @@
-2026-11-29 model=gemini-3.5-flash-lite 新規3件 / 対象4件
-book:22172381: ルール違反または不完全な出力のため不採用
+2026-11-30 model=gemini-3.5-flash-lite 新規4件 / 対象4件
 
-2026-11-29 model=gemini-3.5-flash-lite 新規30件 / 対象30件
-
+2026-11-30 model=gemini-3.5-flash-lite 新規26件 / 対象28件
+shark:10000580: ルール違反または不完全な出力のため不採用
+migaber:10000163: ルール違反または不完全な出力のため不採用
+2026-11-30 model=gemini-3.5-flash-lite 新規1件 / 対象1件
 [food] 30件
 [beauty] 30件
 [appliances] 30件
 [interior] 30件
-[daily] 30件
+[daily] 29件
 [baby] 30件
-[budget] 総合599件中 41件が条件に一致
+[budget] 総合595件中 39件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
-[names] 短い名前 新規67件 / 対象74件
+[names] 短い名前 新規46件 / 対象55件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規3件 / 対象3件
+[names] 短い名前 新規2件 / 対象3件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：マガジン（写真と明朝体の特集ページ）／声：冥鳴ひまり
-[shorts] shorts/2026-11-29-fuku-kids.mp4 35秒 子どもの福袋
+[shorts] 作り：イラスト（集中線といらすとや／画像は手書きメモ風）／声：春日部つむぎ
+[shorts] shorts/2026-11-30-agete.mp4 59秒 楽天で買ってよかった
+神商品あげてけ
+[shorts] shorts/2026-11-30-xmas-coffret.mp4 33秒 クリスマスコフレ
 人気TOP3
-[shorts] shorts/2026-11-29-xmas-kids.mp4 33秒 子どもへのクリスマス
-おもちゃ人気TOP3
-[shorts] shorts/2026-11-29-furusato-qty.mp4 47秒 ふるさと納税クイズ
+[shorts] shorts/2026-11-30-furusato-qty.mp4 46秒 ふるさと納税クイズ
 1万円で何kg届く？
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 90件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 89件・car 0件・outdoor 90件・liquor 90件
-[room] 説明を取って紹介文を作成: 36/52件（検索の失敗 0件・説明なし 16件・残りは紹介文の検査で不採用）
-[room] 男性向け 4件
-[room] 今日の動画の商品 3件・1000円台 2件・ほかのジャンル 17件・ふるさと納税 0件
+[room] 追加の候補: food 60件・beauty 60件・appliances 59件・interior 60件・daily 60件・baby 60件・sweets 85件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 89件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 35/53件（検索の失敗 0件・説明なし 16件・残りは紹介文の検査で不採用）
+[room] 男性向け 3件
+[room] 今日の動画の商品 3件・1000円台 1件・ほかのジャンル 18件・ふるさと納税 0件
 [room] 投稿リスト 22件
 [threads] 投稿 6本
 [pinterest] RSS に 3件追加
 [sns] Instagram 予約表に 4件追加
 [sns] Threads・Instagram 計画 6件
-[names] 短い名前 新規1件 / 対象9件
+[names] 短い名前 新規20件 / 対象21件
 [replies] 質問 43件
 [report] テーマ 5件

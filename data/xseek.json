@@ -1,5 +1,5 @@
 {
-"day": "2026-11-29",
+"day": "2026-11-30",
 "words": [
 [
 "加湿器",
@@ -7,7 +7,7 @@
 {
 "name": "ハイブリッド加湿器 5L 大容量",
 "price": 6780,
-"reviews": 12138,
+"reviews": 12204,
 "rating": 4.29,
 "url": "https://item.rakuten.co.jp/liberesta/aqua-m1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -19,7 +19,7 @@
 {
 "name": "加湿器 卓上 超音波 350ml 大容量",
 "price": 1880,
-"reviews": 10039,
+"reviews": 10066,
 "rating": 4.45,
 "url": "https://item.rakuten.co.jp/milicute-himawari/x06-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -29,9 +29,9 @@
 ]
 },
 {
-"name": "超音波加湿器 大容量 卓上 小型",
+"name": "超音波加湿器 J8 J1 2.5L大容量",
 "price": 2499,
-"reviews": 6513,
+"reviews": 6530,
 "rating": 4.37,
 "url": "https://item.rakuten.co.jp/gracevally/grace-j1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -41,9 +41,9 @@
 ]
 },
 {
-"name": "加湿器 ハイブリッド 上から給水 大容量 6.5L",
+"name": "加湿器 特許取得 大容量 6.5L ハイブリッド",
 "price": 12999,
-"reviews": 6153,
+"reviews": 6154,
 "rating": 4.36,
 "url": "https://item.rakuten.co.jp/dondon/jxh-002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -60,13 +60,25 @@
 {
 "name": "ハンドクリーム 80g てんまん",
 "price": 2000,
-"reviews": 1990,
+"reviews": 1991,
 "rating": 4.61,
 "url": "https://item.rakuten.co.jp/tenman-kosho-yakubo/bvhs02/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "米ぬかや日本酒などの日本食成分を配合している",
 "顔や体など全身の保湿に使うことができる",
 "無香料や無添加の低刺激な処方で作られている"
+]
+},
+{
+"name": "ファンケル ブライトニング＆エイジングケア",
+"price": 1100,
+"reviews": 891,
+"rating": 4.71,
+"url": "https://item.rakuten.co.jp/fancl-shop/3093-22/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"保湿と美白とエイジングケアをひとつで叶える",
+"防腐剤や合成香料などを含まない無添加仕様",
+"約70回分使える内容量50gのチューブ"
 ]
 },
 {
@@ -82,7 +94,7 @@
 ]
 },
 {
-"name": "オルナオーガニック ハンドクリーム 43g",
+"name": "オルナオーガニック ハンドクリーム",
 "price": 2200,
 "reviews": 749,
 "rating": 4.7,
@@ -91,18 +103,6 @@
 "コラーゲンやヒアルロン酸などの美容成分を配合",
 "25種の植物由来エキスで手肌を保湿する",
 "香料や着色料などを不使用とした無添加仕様"
-]
-},
-{
-"name": "シャネル ハンドクリーム ラ クレーム マン デニム",
-"price": 9980,
-"reviews": 736,
-"rating": 4.77,
-"url": "https://item.rakuten.co.jp/rush-mall/chanel-030/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"手元にうるおいを与える50mlのハンドクリーム",
-"持ち運びしやすい可愛らしい卵型の容器を採用",
-"贈り物や自分用としても選ばれているアイテム"
 ]
 }
 ]
@@ -166,7 +166,7 @@
 {
 "name": "れんげ化粧水 140cc",
 "price": 1200,
-"reviews": 9972,
+"reviews": 9977,
 "rating": 4.74,
 "url": "https://item.rakuten.co.jp/renngekesyousui/10000002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -178,7 +178,7 @@
 {
 "name": "Anua 化粧水",
 "price": 2950,
-"reviews": 3174,
+"reviews": 3175,
 "rating": 4.72,
 "url": "https://item.rakuten.co.jp/anuajapan/anua00023/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -202,7 +202,7 @@
 {
 "name": "月桃の泉 大容量 化粧水",
 "price": 10044,
-"reviews": 2131,
+"reviews": 2130,
 "rating": 4.59,
 "url": "https://item.rakuten.co.jp/mahou-soap/getto-izumi500/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -217,9 +217,9 @@
 "毛布",
 [
 {
-"name": "毛布 シングル 140×200cm ブランケット",
+"name": "毛布 シングル 140×200cm",
 "price": 1580,
-"reviews": 11542,
+"reviews": 11544,
 "rating": 4.58,
 "url": "https://item.rakuten.co.jp/dondon/mf-003/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -253,10 +253,10 @@
 ]
 },
 {
-"name": "毛布 ブランケット モコモコ とろとろ ふわふわ",
+"name": "毛布 ブランケット シングル セミダブル",
 "price": 2980,
-"reviews": 4984,
-"rating": 4.73,
+"reviews": 5008,
+"rating": 4.72,
 "url": "https://item.rakuten.co.jp/t-interior/htc50/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "ポリエステルなどの素材を用いた6層構造の毛布",
@@ -272,8 +272,8 @@
 {
 "name": "電気毛布 掛け敷き モコモコブランケット",
 "price": 12900,
-"reviews": 4058,
-"rating": 4.56,
+"reviews": 4072,
+"rating": 4.55,
 "url": "https://item.rakuten.co.jp/hitidear/cozywave-g1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "肌ざわりの良いふわとろモコモコ素材を使用している",
@@ -284,7 +284,7 @@
 {
 "name": "電気毛布 掛け敷き 洗える 電気ひざ掛け",
 "price": 9860,
-"reviews": 2842,
+"reviews": 2863,
 "rating": 4.63,
 "url": "https://item.rakuten.co.jp/itsube-souken/ppr-blanket/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -296,7 +296,7 @@
 {
 "name": "電気毛布 JBS401D_B JBS401G",
 "price": 2790,
-"reviews": 2374,
+"reviews": 2382,
 "rating": 4.52,
 "url": "https://item.rakuten.co.jp/lifejoy-shop/jbs401/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -308,8 +308,8 @@
 {
 "name": "ふわとろ毛布 電気毛布 掛け敷き ブランケット",
 "price": 11980,
-"reviews": 1529,
-"rating": 4.62,
+"reviews": 1536,
+"rating": 4.61,
 "url": "https://item.rakuten.co.jp/kukuya/cozywave-r2-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "10段階の温度調節とダニ退治モードを搭載している",
@@ -349,8 +349,8 @@
 {
 "name": "蓄熱式湯たんぽ 充電式 コードレス カバー付き",
 "price": 1980,
-"reviews": 856,
-"rating": 4.52,
+"reviews": 858,
+"rating": 4.53,
 "url": "https://item.rakuten.co.jp/creaswing/gds-311-0002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "30から65度まで温度調整ができる充電式湯たんぽ",
@@ -361,7 +361,7 @@
 {
 "name": "湯たんぽ カバー 1L 2L",
 "price": 1980,
-"reviews": 806,
+"reviews": 811,
 "rating": 4.67,
 "url": "https://item.rakuten.co.jp/creaswing/gds-311-0004/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -376,7 +376,7 @@
 "ヒーター",
 [
 {
-"name": "セラミックファンヒーター 人感センサー 電気ストーブ",
+"name": "人感センサー 電気ストーブ セラミックヒーター",
 "price": 6499,
 "reviews": 14768,
 "rating": 4.4,
@@ -390,8 +390,8 @@
 {
 "name": "セラミックヒーター ファンヒーター",
 "price": 3277,
-"reviews": 7181,
-"rating": 4.35,
+"reviews": 7197,
+"rating": 4.36,
 "url": "https://item.rakuten.co.jp/enterb/hw-g1-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "スイッチを入れるとわずか2秒で熱風が出る",
@@ -402,7 +402,7 @@
 {
 "name": "パネルヒーター 足元ヒーター リモコン付き",
 "price": 8980,
-"reviews": 6784,
+"reviews": 6804,
 "rating": 4.5,
 "url": "https://item.rakuten.co.jp/auc-risecreation/y0721/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -414,7 +414,7 @@
 {
 "name": "山善 セラミックファンヒーター 電気ストーブ",
 "price": 6480,
-"reviews": 5888,
+"reviews": 5890,
 "rating": 4.32,
 "url": "https://item.rakuten.co.jp/e-kurashi/1484987/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
