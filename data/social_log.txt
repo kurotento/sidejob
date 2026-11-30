@@ -13,3 +13,7 @@
 11/30 17:30 short: 予約（API zzjHvQ8KJEc） / 720文字
 11/30 19:00 short: 予約（API Ca9ucVXKNvQ） / 518文字
 11/30 20:30 short: 予約（API ELAgLHcW7EQ） / 503文字
+--- 02:08 予約処理[x]: 空き枠 10 / 未予約 0
+--- 02:08 予約処理[threads]: 空き枠 10 / 未予約 0
+--- 02:08 予約処理[instagram]: 空き枠 10 / 未予約 0
+--- 02:08 予約処理[youtube]: API / 未予約 0
