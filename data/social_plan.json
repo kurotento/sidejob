@@ -8,7 +8,8 @@
    "due": "2026-11-30T04:28:30.000Z",
    "text": "楽天 #PR\n今日は5と0のつく日！\n楽天カードで買う人はエントリーを忘れずに✍️\n（条件は楽天の公式ページで確認してね）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html",
    "image": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "risers",
@@ -20,7 +21,8 @@
     "rakuten24:11348602",
     "roomy:10018139",
     "toucher-home:10000264"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -29,7 +31,8 @@
    "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -38,7 +41,8 @@
    "text": "楽天 #PR\n🎬楽天で買ってよかった 神商品あげてけ【11/30】\nらんくまが30秒で紹介するよ\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #買い回り",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-11-30-agete.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
