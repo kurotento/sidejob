@@ -1,5 +1,5 @@
 {
-"day": "2026-12-01",
+"day": "2026-12-02",
 "words": [
 [
 "加湿器",
@@ -7,7 +7,7 @@
 {
 "name": "ハイブリッド加湿器 5L 大容量",
 "price": 6780,
-"reviews": 12254,
+"reviews": 12285,
 "rating": 4.29,
 "url": "https://item.rakuten.co.jp/liberesta/aqua-m1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -19,7 +19,7 @@
 {
 "name": "加湿器 卓上 超音波 350ml 大容量",
 "price": 1880,
-"reviews": 10096,
+"reviews": 10120,
 "rating": 4.45,
 "url": "https://item.rakuten.co.jp/milicute-himawari/x06-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -29,9 +29,9 @@
 ]
 },
 {
-"name": "加湿器 J8 J1 500mL/2.5L大容量 卓上",
+"name": "加湿器 500mL/2.5L大容量 卓上 小型",
 "price": 2499,
-"reviews": 6543,
+"reviews": 6548,
 "rating": 4.37,
 "url": "https://item.rakuten.co.jp/gracevally/grace-j1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -41,9 +41,9 @@
 ]
 },
 {
-"name": "加湿器 特許取得 大容量 6.5L ハイブリッド",
+"name": "加湿器 大容量 6.5L ハイブリッド 上から給水",
 "price": 12999,
-"reviews": 6156,
+"reviews": 6157,
 "rating": 4.36,
 "url": "https://item.rakuten.co.jp/dondon/jxh-002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -60,7 +60,7 @@
 {
 "name": "ハンドクリーム 80g てんまん",
 "price": 2000,
-"reviews": 1991,
+"reviews": 1992,
 "rating": 4.61,
 "url": "https://item.rakuten.co.jp/tenman-kosho-yakubo/bvhs02/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -83,7 +83,7 @@
 },
 {
 "name": "ロクシタン パフュームド ハンドクリーム 30ml",
-"price": 1120,
+"price": 1280,
 "reviews": 817,
 "rating": 4.52,
 "url": "https://item.rakuten.co.jp/sara-style/m-c-lt-081/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
@@ -111,7 +111,19 @@
 "ボディクリーム",
 [
 {
-"name": "ボディクリーム 保湿 顔 かかと 全身 乾燥肌「",
+"name": "ビーハニー 越冬クリーム n 220g",
+"price": 2750,
+"reviews": 447,
+"rating": 4.85,
+"url": "https://item.rakuten.co.jp/houseofrose-shop/44984/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"顔と体の両方に使える全身用保湿クリームだよ",
+"ハチミツやローヤルゼリープロテインを配合しているよ",
+"シナジーモイスト成分が乾燥や肌荒れを防ぐよ"
+]
+},
+{
+"name": "オルナオーガニック ボディクリーム 200g",
 "price": 2280,
 "reviews": 423,
 "rating": 4.57,
@@ -135,27 +147,15 @@
 ]
 },
 {
-"name": "ULRUB ボディクリーム 120g",
-"price": 3980,
-"reviews": 324,
-"rating": 4.53,
-"url": "https://item.rakuten.co.jp/churacos/r_ulrub_cream_01/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"name": "ボディクリーム フェイス fafra",
+"price": 2970,
+"reviews": 327,
+"rating": 4.64,
+"url": "https://item.rakuten.co.jp/import-garden/fafra-og-bodycream/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
-"沖縄産ヨモギオイルや海シルトなどの成分を配合している",
-"ひじやひざ、お尻を含む全身に使えるジェルクリーム",
-"ヒアルロン酸やコラーゲンなどの保湿成分が含まれている"
-]
-},
-{
-"name": "ジョー マローン ロンドン ボディ クレーム",
-"price": 6380,
-"reviews": 291,
-"rating": 4.26,
-"url": "https://item.rakuten.co.jp/jomalone/52962/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"植物由来の保湿成分が肌に潤いを与える",
-"リボンを結んだエレガントな箱でお届け",
-"多彩な香りから好みの種類を選べる"
+"世界基準のコスモスオーガニック認証を取得している",
+"天然由来成分100％でシアバターやヒアルロン酸を配合",
+"高保湿でありながら肌にすっとなじみベタつかない質感"
 ]
 }
 ]
@@ -166,7 +166,7 @@
 {
 "name": "れんげ化粧水 140cc 生レモン果汁の化粧水",
 "price": 1200,
-"reviews": 9988,
+"reviews": 9998,
 "rating": 4.74,
 "url": "https://item.rakuten.co.jp/renngekesyousui/10000002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -219,7 +219,7 @@
 {
 "name": "毛布 シングル 140×200cm",
 "price": 1580,
-"reviews": 11545,
+"reviews": 11546,
 "rating": 4.58,
 "url": "https://item.rakuten.co.jp/dondon/mf-003/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -231,7 +231,7 @@
 {
 "name": "西川 毛布 シングル 140×200cm 2枚合わせ",
 "price": 3980,
-"reviews": 8624,
+"reviews": 8625,
 "rating": 4.57,
 "url": "https://item.rakuten.co.jp/futon/838309/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -253,9 +253,9 @@
 ]
 },
 {
-"name": "NERUS ふわとろ毛布",
+"name": "毛布 ブランケット シングル セミダブル",
 "price": 2980,
-"reviews": 5049,
+"reviews": 5063,
 "rating": 4.72,
 "url": "https://item.rakuten.co.jp/t-interior/htc50/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -272,8 +272,8 @@
 {
 "name": "電気毛布 掛け敷き モコモコブランケット",
 "price": 12900,
-"reviews": 4083,
-"rating": 4.55,
+"reviews": 4089,
+"rating": 4.56,
 "url": "https://item.rakuten.co.jp/hitidear/cozywave-g1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "肌ざわりの良いふわとろモコモコ素材を使用している",
@@ -284,7 +284,7 @@
 {
 "name": "電気毛布 掛け敷き 洗える 電気ひざ掛け",
 "price": 9860,
-"reviews": 2877,
+"reviews": 2893,
 "rating": 4.63,
 "url": "https://item.rakuten.co.jp/itsube-souken/ppr-blanket/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -296,8 +296,8 @@
 {
 "name": "電気毛布 敷き",
 "price": 3100,
-"reviews": 2392,
-"rating": 4.52,
+"reviews": 2394,
+"rating": 4.53,
 "url": "https://item.rakuten.co.jp/lifejoy-shop/jbs401/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "腰から足元を重点的に温める頭寒足熱配線を採用している",
@@ -308,7 +308,7 @@
 {
 "name": "ふわとろ毛布 電気毛布 掛け敷き ブランケット",
 "price": 11980,
-"reviews": 1539,
+"reviews": 1543,
 "rating": 4.62,
 "url": "https://item.rakuten.co.jp/kukuya/cozywave-r2-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -361,7 +361,7 @@
 {
 "name": "湯たんぽ カバー 1L 2L",
 "price": 1980,
-"reviews": 817,
+"reviews": 824,
 "rating": 4.67,
 "url": "https://item.rakuten.co.jp/creaswing/gds-311-0004/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -376,7 +376,7 @@
 "ヒーター",
 [
 {
-"name": "ヒーター 人感センサー 電気ストーブ 足元 オフィス",
+"name": "セラミックヒーター 人感センサー",
 "price": 6999,
 "reviews": 14771,
 "rating": 4.4,
@@ -388,21 +388,9 @@
 ]
 },
 {
-"name": "セラミックヒーター ファンヒーター",
-"price": 3277,
-"reviews": 7215,
-"rating": 4.35,
-"url": "https://item.rakuten.co.jp/enterb/hw-g1-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"スイッチを入れるとわずか2秒で熱風が出る",
-"約708gの軽量でコンパクトな本体サイズ",
-"転倒時や過熱時に自動で電源が切れる機能"
-]
-},
-{
-"name": "パネルヒーター 足元ヒーター",
+"name": "パネルヒーター 足元ヒーター リモコン付き",
 "price": 8980,
-"reviews": 6832,
+"reviews": 6845,
 "rating": 4.5,
 "url": "https://item.rakuten.co.jp/auc-risecreation/y0721/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -414,13 +402,25 @@
 {
 "name": "山善 セラミックファンヒーター 電気ストーブ",
 "price": 6480,
-"reviews": 5891,
+"reviews": 5892,
 "rating": 4.32,
 "url": "https://item.rakuten.co.jp/e-kurashi/1484987/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "電源を入れてすぐに温風が出る速暖仕様",
 "強弱の2段階で出力を切り替え可能",
 "転倒オフスイッチを搭載した設計"
+]
+},
+{
+"name": "Lafuture パネルヒーター 足元",
+"price": 5980,
+"reviews": 5007,
+"rating": 4.37,
+"url": "https://item.rakuten.co.jp/premium-interior/lff-ph01/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"高精度AI温度コントロールを搭載している",
+"発熱素材の最高温度が70度にアップしている",
+"電源コードの長さが245cmに伸びている"
 ]
 }
 ]

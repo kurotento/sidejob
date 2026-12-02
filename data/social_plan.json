@@ -1,26 +1,36 @@
 {
- "day": "2026-12-01",
+ "day": "2026-12-02",
  "sale": [],
  "posts": [
   {
+   "kind": "risers",
+   "time": "18:00",
+   "due": "2026-12-02T09:16:56.000Z",
+   "text": "楽天 #PR\nランキング急上昇中のやつ\n1️⃣きらっとごはん 白米 無洗米 玄米（12位UP）\n2️⃣令和8年産 国産 ブレンド米 極味精米 5kg 10…（11位UP）\n3️⃣SK-II ピテラ パワー デュオ トライアルキット（10位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#きらっとごはん #ブレンド米 #ピテラ",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-02-00-risers.png",
+   "codes": [
+    "jcrops:10008581",
+    "yama-oatmeal-institute:10000024",
+    "sk-ii:10003015"
+   ]
+  },
+  {
    "kind": "alert",
-   "time": "12/01 21:00",
-   "due": "2026-12-01T11:39:19.000Z",
-   "text": "楽天 #PR\n楽天ROOMを更新したよ✨\n今日ランキングに入っていたものを追加しました\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "time": "12/02 21:00",
+   "due": "2026-12-02T11:41:13.000Z",
+   "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   },
   {
    "kind": "video",
-   "time": "12/01 20:30",
-   "due": "2026-12-01T12:31:55.000Z",
-   "text": "楽天 #PR\n🎬1位は4,520円｜食べ物の福袋 人気TOP3【12/1】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/02 20:30",
+   "due": "2026-12-02T12:32:08.000Z",
+   "text": "楽天 #PR\n🎬1位は1,600円｜服の福袋 人気TOP3【12/2】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
-   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-01-fuku-food.mp4",
-   "codes": [],
-   "scheduled": true
+   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-02-fuku-fashion.mp4",
+   "codes": []
   }
  ]
 }
