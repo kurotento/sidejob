@@ -32,7 +32,9 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           today=$(TZ=Asia/Tokyo date +%F)
-          if git log --since="${today}T00:00:00+09:00" --grep="ranking snapshot" --format=%h | grep -q .; then
+          # 起動した時点の版ではなく、いまの main を見る（12/2 先に走った回の記録が見えず二重に作った）
+          git fetch -q origin main
+          if git log origin/main --since="${today}T00:00:00+09:00" --grep="ranking snapshot" --format=%h | grep -q .; then
             echo "今日の分はもうできているので作り直さない"; echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
