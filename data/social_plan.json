@@ -12,7 +12,8 @@
     "jcrops:10008581",
     "yama-oatmeal-institute:10000024",
     "sk-ii:10003015"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -21,7 +22,8 @@
    "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -30,7 +32,8 @@
    "text": "楽天 #PR\n🎬1位は1,600円｜服の福袋 人気TOP3【12/2】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-02-fuku-fashion.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
