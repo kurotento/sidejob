@@ -10,7 +10,8 @@
    "due": "2026-12-03T23:28:51.000Z",
    "text": "楽天 #PR\nお買い物マラソン開催中！\n1ショップ1,000円以上の買い回りでポイント倍率が上がるやつ\n送料無料の1000円台、まとめてます\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#お買い物マラソン",
    "image": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "risers",
@@ -22,7 +23,8 @@
     "futon-colors:10000194",
     "orbtech:10000027",
     "sanho-store:10000068"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -32,7 +34,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-04-02-single.jpg",
    "codes": [
     "darkangel:10020528"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -41,7 +44,8 @@
    "text": "楽天 #PR\n🎬楽天で買ってよかった 福袋あげてけ【12/4】\nらんくまが30秒で紹介するよ\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #買い回り",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-04-agete.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -50,7 +54,8 @@
    "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
