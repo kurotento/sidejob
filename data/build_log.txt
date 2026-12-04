@@ -1,7 +1,7 @@
-2026-12-04 model=gemini-3.5-flash-lite 新規4件 / 対象4件
+2026-12-05 model=gemini-3.5-flash-lite 新規9件 / 対象9件
 
-2026-12-04 model=gemini-3.5-flash-lite 新規25件 / 対象30件
-angelique:10016960: HTTP 503 {
+2026-12-05 model=gemini-3.5-flash-lite 新規31件 / 対象34件
+biohealboh:10000209: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -9,49 +9,55 @@ angelique:10016960: HTTP 503 {
   }
 }
 
-tritre:10000376: ルール違反または不完全な出力のため不採用
-caramelcafe:10039433: Expecting property name enclosed in double quotes: line 9 column 3 (char 365)
-cheeryshop:10000070: ルール違反または不完全な出力のため不採用
-2026-12-04 model=gemini-3.5-flash-lite 新規1件 / 対象1件
+auc-risecreation:10005082: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+kino-kishu:10000171: ルール違反または不完全な出力のため不採用
+2026-12-05 model=gemini-3.5-flash-lite 新規2件 / 対象2件
 [food] 30件
 [beauty] 30件
-[appliances] 30件
+[appliances] 29件
 [interior] 30件
 [daily] 30件
 [baby] 30件
-[budget] 総合600件中 37件が条件に一致
+[budget] 総合591件中 41件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
-[names] 短い名前 新規70件 / 対象76件
+[names] 短い名前 新規97件 / 対象103件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規20件 / 対象22件
+[names] 短い名前 新規16件 / 対象20件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：イラスト（集中線といらすとや／画像は手書きメモ風）／声：春日部つむぎ
-[shorts] shorts/2026-12-04-agete.mp4 58秒 楽天で買ってよかった
-福袋あげてけ
-[shorts] shorts/2026-12-04-agete-budget.mp4 58秒 楽天でレビュー0件超え
-1000円台の神商品6選
-[shorts] shorts/2026-12-04-agete-furu.mp4 58秒 ふるさと納税で
-得しかない返礼品6選
+[shorts] 作り：まとめ（黒帯タイトルと順位一覧／画像は速報風）／声：No.7
+[shorts] shorts/2026-12-05-fuku-cosme.mp4 36秒 コスメの福袋
+人気TOP3
+[shorts] shorts/2026-12-05-xmas-coffret.mp4 32秒 クリスマスコフレ
+人気TOP3
+[shorts] shorts/2026-12-05-agete-furu.mp4 60秒 ふるさと納税で
+得しかない返礼品7選
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 59件・daily 60件・baby 60件・sweets 90件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 90件
-[room] 説明を取って紹介文を作成: 34/51件（検索の失敗 0件・説明なし 12件・残りは紹介文の検査で不採用）
-[room] 男性向け 3件
-[room] 今日の動画の商品 0件・1000円台 3件・ほかのジャンル 19件・ふるさと納税 0件
+[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 60件・daily 59件・baby 60件・sweets 90件・bag 90件・kitchen 90件・pet 90件・mens 88件・pc 89件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 35/45件（検索の失敗 0件・説明なし 7件・残りは紹介文の検査で不採用）
+[room] 男性向け 0件
+[room] 今日の動画の商品 3件・1000円台 9件・ほかのジャンル 10件・ふるさと納税 0件
 [room] 投稿リスト 22件
 [threads] 投稿 6本
 [pinterest] RSS に 3件追加
 [sns] Instagram 予約表に 4件追加
-[sns] Threads・Instagram 計画 6件
-[names] 短い名前 新規36件 / 対象46件
+[sns] Threads・Instagram 計画 7件
+[names] 短い名前 新規82件 / 対象89件
 [replies] 質問 43件
 [report] テーマ 4件
