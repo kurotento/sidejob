@@ -1,5 +1,5 @@
 {
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "sale": [
   "楽天スーパーSALE"
  ],
@@ -7,85 +7,59 @@
   {
    "kind": "event",
    "time": "09:00",
-   "due": "2026-12-06T00:16:55.000Z",
+   "due": "2026-12-06T23:22:07.000Z",
    "text": "楽天 #PR\nお買い物マラソン開催中！\n1ショップ1,000円以上の買い回りでポイント倍率が上がるやつ\n送料無料の1000円台、まとめてます\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#お買い物マラソン",
    "image": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   },
   {
    "kind": "alert",
-   "time": "12/06 12:15",
-   "due": "2026-12-06T02:52:27.000Z",
-   "text": "楽天 #PR\n食べ物の福袋 2027\n\n懸賞付き新春グルメ福袋14種26食 福袋 セット 2027 松屋 防災 備蓄 ロ…\n6,390円\n★4.7（レビュー1,199件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya%2Ffuku-k%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/07 12:15",
+   "due": "2026-12-07T02:56:17.000Z",
+   "text": "楽天 #PR\n服の福袋 2027\n\n福袋 2027 メンズ ワイシャツ ネクタイ 靴下 ベルト タイピン 中身が見え…\n7,980円\n★4.3（レビュー225件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshirtshouse%2Fat-ml-fuku-1160%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   },
   {
    "kind": "risers",
    "time": "13:30",
-   "due": "2026-12-06T05:06:37.000Z",
-   "text": "楽天 #PR\n昨日からぐんぐん順位が上がってる\n1️⃣NISHIZARC 隙間掃除ブラシ（25位UP）\n2️⃣アロベビー ミルクローション つめかえ用…（21位UP）\n3️⃣エリクシール シュペリエル レチノパワー…（20位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#隙間掃除ブラシ #アロベビー #エリクシール #楽天スーパーSALE",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-06-01-risers.png",
+   "due": "2026-12-07T04:04:58.000Z",
+   "text": "楽天 #PR\n今これ急に売れてる📈\n1️⃣Ulike Air 10 Max IPL 光美容器 69,800円（24位UP）\n2️⃣トーンアップUV（21位UP）\n3️⃣アルティム8∞ ベストセラーキット（20位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#光美容器 #ベストセラーキット #楽天スーパーSALE",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-07-01-risers.png",
    "codes": [
-    "decori:10000583",
-    "babycresco:10000951",
-    "yayoi-cosme:10014729"
-   ],
-   "scheduled": true
+    "ulike-store:10000046",
+    "larocheposay:10000039",
+    "shuuemura:10000018"
+   ]
   },
   {
    "kind": "single",
    "time": "18:00",
-   "due": "2026-12-06T09:38:59.000Z",
-   "text": "楽天 #PR\nレビュー5,000件超えの定番\n\nはちみつ紅茶 ハチミツティー 2箱 50包\n1,000円、送料無料！（★4.5）\nJB Honey`sのはちみつ紅茶セットは、はちみつパウダーを使ったティーバッグの詰め合わせだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-hanwha-10001756.html\n#はちみつ紅茶 #楽天スーパーSALE",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-06-02-single.jpg",
+   "due": "2026-12-07T08:17:07.000Z",
+   "text": "楽天 #PR\nレビュー1,000件超えの定番\n\nファミリーマート 1,000円\n1,000円、送料無料！（★4.1）\nこれは国内のファミリーマートでのお支払いに使える1,000円分のeギフトだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-rakkenshop-10000083.html\n#ファミリーマート #楽天スーパーSALE",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-07-02-single.jpg",
    "codes": [
-    "hanwha:10001756"
-   ],
-   "scheduled": true
-  },
-  {
-   "kind": "weekly",
-   "time": "12/06 19:10",
-   "due": "2026-12-06T10:55:12.000Z",
-   "text": "楽天 #PR\n保存版📌 今週の1000円台・送料無料 売れ筋TOP10\n買い回りの候補に使ってね\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #1000円台 #買い回り",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-06-weekly-budget.png",
-   "video": "",
-   "codes": [],
-   "scheduled": true
+    "rakkenshop:10000083"
+   ]
   },
   {
    "kind": "video",
-   "time": "12/06 20:30",
-   "due": "2026-12-06T11:45:50.000Z",
-   "text": "楽天 #PR\n🎬1位は6,390円｜食べ物の福袋 人気TOP3【12/6】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/07 20:30",
+   "due": "2026-12-07T11:36:06.000Z",
+   "text": "楽天 #PR\n🎬1位は7,980円｜服の福袋 人気TOP3【12/7】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
-   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-06-fuku-food.mp4",
-   "codes": [],
-   "scheduled": true
-  },
-  {
-   "kind": "weekly",
-   "time": "12/06 21:10",
-   "due": "2026-12-06T12:28:42.000Z",
-   "text": "楽天 #PR\n保存版📌 ふるさと納税 寄付1万円以下の人気返礼品TOP10\nレビューの多い定番から選べるよ\n👇\nhttps://kurotento.github.io/sidejob/furusato/price.html\n#ふるさと納税 #楽天ふるさと納税 #返礼品",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-06-weekly-furusato.png",
-   "video": "",
-   "codes": [],
-   "scheduled": true
+   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-07-fuku-fashion.mp4",
+   "codes": []
   },
   {
    "kind": "alert",
-   "time": "12/06 21:00",
-   "due": "2026-12-06T13:19:58.000Z",
-   "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "time": "12/07 21:00",
+   "due": "2026-12-07T12:16:23.000Z",
+   "text": "楽天 #PR\n収納・日用品の人気どころを楽天ROOMに集めてます📦\n寝る前のお買い物チェックにどうぞ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   }
  ]
 }

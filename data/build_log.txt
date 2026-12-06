@@ -1,10 +1,7 @@
-2026-12-06 model=gemini-3.5-flash-lite 新規16件 / 対象17件
-cottontown:10000027: ルール違反または不完全な出力のため不採用
+2026-12-07 model=gemini-3.5-flash-lite 新規4件 / 対象4件
 
-2026-12-06 model=gemini-3.5-flash-lite 新規27件 / 対象31件
-cottontown:10000027: ルール違反または不完全な出力のため不採用
-exception5251:10000495: ルール違反または不完全な出力のため不採用
-larutan:10000154: HTTP 503 {
+2026-12-07 model=gemini-3.5-flash-lite 新規26件 / 対象29件
+exrevo:10000987: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -12,7 +9,8 @@ larutan:10000154: HTTP 503 {
   }
 }
 
-auc-risecreation:10005082: ルール違反または不完全な出力のため不採用
+maguronoyamashita:10000018: ルール違反または不完全な出力のため不採用
+marutengroup:10000021: ルール違反または不完全な出力のため不採用
 
 [food] 30件
 [beauty] 30件
@@ -20,39 +18,41 @@ auc-risecreation:10005082: ルール違反または不完全な出力のため�
 [interior] 30件
 [daily] 30件
 [baby] 30件
-[budget] 総合598件中 79件が条件に一致
+[budget] 総合598件中 55件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
-[names] 短い名前 新規111件 / 対象154件
+[names] gemini-3.5-flash-lite 失敗: HTTP Error 503: Service Unavailable
+[names] gemini-3.8-flash 失敗: The read operation timed out
+[names] 短い名前 新規52件 / 対象95件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規8件 / 対象9件
+[names] 短い名前 新規6件 / 対象6件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：ポップ（らんくまのランキング）／声：ずんだもん
-[shorts] shorts/2026-12-06-fuku-food.mp4 39秒 食べ物の福袋
+[shorts] 作り：マガジン（写真と明朝体の特集ページ）／声：冥鳴ひまり
+[shorts] shorts/2026-12-07-fuku-fashion.mp4 33秒 服の福袋
 人気TOP3
-[shorts] shorts/2026-12-06-xmas-gift-her.mp4 38秒 女性へのクリスマス
-プレゼントTOP3
-[shorts] shorts/2026-12-06-agete-furu.mp4 60秒 ふるさと納税で
+[shorts] shorts/2026-12-07-agete-monster.mp4 59秒 楽天でレビュー6000件超え
+怪物級の神商品5選
+[shorts] shorts/2026-12-07-agete-furu.mp4 60秒 ふるさと納税で
 得しかない返礼品7選
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 59件・beauty 60件・appliances 59件・interior 60件・daily 60件・baby 60件・sweets 90件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 87件・car 0件・outdoor 90件・liquor 90件
-[room] 説明を取って紹介文を作成: 33/44件（検索の失敗 0件・説明なし 7件・残りは紹介文の検査で不採用）
-[room] 男性向け 0件
-[room] 今日の動画の商品 3件・1000円台 10件・ほかのジャンル 9件・ふるさと納税 0件
+[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 90件・bag 89件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 34/49件（検索の失敗 0件・説明なし 12件・残りは紹介文の検査で不採用）
+[room] 男性向け 4件
+[room] 今日の動画の商品 2件・1000円台 5件・ほかのジャンル 15件・ふるさと納税 0件
 [room] 投稿リスト 22件
 [threads] 投稿 6本
 [pinterest] RSS に 3件追加
 [sns] Instagram 予約表に 4件追加
 [sns] Threads・Instagram 計画 7件
-[names] 短い名前 新規17件 / 対象25件
+[names] 短い名前 新規5件 / 対象14件
 [replies] 質問 44件
 [report] テーマ 4件
