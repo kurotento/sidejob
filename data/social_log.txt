@@ -1,1 +1,18 @@
 2026-12-09 計画 6件（セール判定: ['楽天スーパーSALE'] / 残り枠 3 / 候補 57）
+--- 07:28 予約処理[x]: 空き枠 10 / 未予約 6
+09:00 event: 失敗 Invalid post: A post with the same content is already scheduled or was sent on this channel within 24 hours of this one. Edit the post, or schedule it more than 24 hours apart.
+12/09 12:15 alert: 予約 / 208文字
+13:30 risers: 予約 / 279文字
+18:00 single: 予約 / 271文字
+12/09 20:30 video: 予約 / 146文字
+12/09 21:00 alert: 予約 / 135文字
+--- 07:28 予約処理[threads]: 空き枠 10 / 未予約 4
+12/09 12:15 threads: 予約（返信つき） / 185文字
+12/09 19:00 threads: 予約（返信つき） / 211文字
+12/09 20:15 video: 予約 / 164文字
+12/09 21:30 threads: 予約（返信つき） / 138文字
+--- 07:28 予約処理[instagram]: 空き枠 10 / 未予約 0
+--- 07:28 予約処理[youtube]: API / 未予約 3
+12/09 17:30 short: 予約（API 8ICnlMFjRcA） / 551文字
+12/09 19:00 short: 予約（API cqNqYK_tQfA） / 799文字
+12/09 20:30 short: 予約（API KGT743dRUtA） / 708文字
