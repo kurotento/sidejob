@@ -1,5 +1,5 @@
 {
- "day": "2026-12-08",
+ "day": "2026-12-09",
  "sale": [
   "楽天スーパーSALE"
  ],
@@ -7,65 +7,59 @@
   {
    "kind": "event",
    "time": "09:00",
-   "due": "2026-12-08T00:00:08.000Z",
+   "due": "2026-12-08T23:15:36.000Z",
    "text": "楽天 #PR\nお買い物マラソン開催中！\n1ショップ1,000円以上の買い回りでポイント倍率が上がるやつ\n送料無料の1000円台、まとめてます\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#お買い物マラソン",
    "image": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   },
   {
    "kind": "alert",
-   "time": "12/08 12:15",
-   "due": "2026-12-08T03:03:49.000Z",
-   "text": "楽天 #PR\n雑貨・キッチンの福袋 2027\n\n福袋 フライパン 炒め鍋 キッチン雑貨 鋏 キッチン フライパン セット キッチ…\n8,800円\n★4.4（レビュー837件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkai%2Fss0341%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/09 12:15",
+   "due": "2026-12-09T02:55:53.000Z",
+   "text": "楽天 #PR\n子ども服・おもちゃの福袋 2027\n\nシール福袋 こども用 福袋 2027 はってはがせる シール遊びセット たっぷり…\n1,000円\n★4.8（レビュー457件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmy-journal%2Fhb00040_041%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   },
   {
    "kind": "risers",
    "time": "13:30",
-   "due": "2026-12-08T05:05:41.000Z",
-   "text": "楽天 #PR\nランキング急上昇中のやつ\n1️⃣キッチンたわし ステンレスたわし ステンレスブラ…（20位UP）\n2️⃣ELEKI LIFT 美顔器 リフトアップ ブラ… 58,000円（13位UP）\n3️⃣SALONIA ペン型美顔器（12位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#チェーンたわし #美顔器 #ペン型美顔器 #楽天スーパーSALE",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-08-01-risers.png",
+   "due": "2026-12-09T05:17:07.000Z",
+   "text": "楽天 #PR\n昨日からぐんぐん順位が上がってる\n1️⃣折りたたみ マットレス（18位UP）\n2️⃣パンパース オムツ さらさらケア パンツ（17位UP）\n3️⃣リンガーハット 長崎ちゃんぽん 8食 セット 3,800円（8位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#折りたたみ #パンパース #リンガーハット #楽天スーパーSALE",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-09-01-risers.png",
    "codes": [
-    "angelingg:10001044",
-    "brighte-onlineshop:10000000",
-    "kobe-beauty-labo:10002820"
-   ],
-   "scheduled": true
+    "dondon:10001821",
+    "netbaby:10028658",
+    "ringerhut:10000331"
+   ]
   },
   {
    "kind": "single",
    "time": "18:00",
-   "due": "2026-12-08T09:48:19.000Z",
-   "text": "楽天 #PR\n1000円台で送料無料のやつ見つけた\n\n無添加ねり梅 120g×4個セット 国産梅 しそ梅\n1,680円、送料無料！（★4.8）\n国産の梅としそと食塩だけで作られた、無添加のしそねり梅のセットだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-fukuumeboshi-10001414.html\n#無添加ねり梅 #楽天スーパーSALE",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-08-02-single.jpg",
+   "due": "2026-12-09T09:43:58.000Z",
+   "text": "楽天 #PR\n昨日から26位も上がってる📈\n\n割れチョコ チョコレート 27種類より2個 選べる割れチョコ\n1,999円、送料無料！（★4.4）\n大浜スイーツアカデミーの割れチョコは、27種類の味から好きなものを2袋選べるチョコレートだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-bokunotamatebakoyafish-10002852.html\n#チョコレート #楽天スーパーSALE",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-09-02-single.jpg",
    "codes": [
-    "fukuumeboshi:10001414"
-   ],
-   "scheduled": true
+    "bokunotamatebakoyafish:10002852"
+   ]
   },
   {
    "kind": "video",
-   "time": "12/08 20:30",
-   "due": "2026-12-08T10:56:39.000Z",
-   "text": "楽天 #PR\n🎬1位は8,800円｜雑貨の福袋 人気TOP3【12/8】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/09 20:30",
+   "due": "2026-12-09T11:40:19.000Z",
+   "text": "楽天 #PR\n🎬1位は1,000円｜子どもの福袋 人気TOP3【12/9】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
-   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-08-fuku-zakka.mp4",
-   "codes": [],
-   "scheduled": true
+   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-09-fuku-kids.mp4",
+   "codes": []
   },
   {
    "kind": "alert",
-   "time": "12/08 21:00",
-   "due": "2026-12-08T11:58:56.000Z",
-   "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "time": "12/09 21:00",
+   "due": "2026-12-09T12:32:28.000Z",
+   "text": "楽天 #PR\n楽天ROOMを更新したよ✨\n今日ランキングに入っていたものを追加しました\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
   }
  ]
 }
