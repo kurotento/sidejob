@@ -16,3 +16,7 @@
 12/09 17:30 short: 予約（API 8ICnlMFjRcA） / 551文字
 12/09 19:00 short: 予約（API cqNqYK_tQfA） / 799文字
 12/09 20:30 short: 予約（API KGT743dRUtA） / 708文字
+--- 04:07 予約処理[x]: 空き枠 10 / 未予約 0
+--- 04:07 予約処理[threads]: 空き枠 10 / 未予約 0
+--- 04:07 予約処理[instagram]: 空き枠 10 / 未予約 0
+--- 04:07 予約処理[youtube]: API / 未予約 0
