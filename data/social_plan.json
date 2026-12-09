@@ -8,7 +8,8 @@
    "due": "2026-12-09T23:39:36.000Z",
    "text": "楽天 #PR\n今日は5と0のつく日！\n楽天カードで買う人はエントリーを忘れずに✍️\n（条件は楽天の公式ページで確認してね）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html",
    "image": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -17,7 +18,8 @@
    "text": "楽天 #PR\nコスメの福袋 2027\n\n2027 選べる コスメ 福袋 (A1) 中身が見える 化粧品 ギフト 福袋 特…\n6,980円\n★4.5（レビュー209件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-cueb%2Ffukufuku01%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "risers",
@@ -29,7 +31,8 @@
     "e-kurashi:10048736",
     "kurashikenkou:10225492",
     "kobe-beauty-labo:10002650"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -39,7 +42,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-10-02-single.jpg",
    "codes": [
     "kenkocom:12079545"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -48,7 +52,8 @@
    "text": "楽天 #PR\n🎬1位は6,980円｜コスメの福袋 人気TOP3【12/10】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-10-fuku-cosme.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -57,7 +62,8 @@
    "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
