@@ -1,5 +1,5 @@
 {
-"day": "2026-12-09",
+"day": "2026-12-10",
 "words": [
 [
 "加湿器",
@@ -7,7 +7,7 @@
 {
 "name": "ハイブリッド加湿器 大容量 5L 超音波式 加熱式",
 "price": 6780,
-"reviews": 12457,
+"reviews": 12478,
 "rating": 4.3,
 "url": "https://item.rakuten.co.jp/liberesta/aqua-m1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -19,7 +19,7 @@
 {
 "name": "加湿器 卓上 超音波 次亜塩素酸水対応 350ml",
 "price": 1880,
-"reviews": 10280,
+"reviews": 10301,
 "rating": 4.46,
 "url": "https://item.rakuten.co.jp/milicute-himawari/x06-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -31,7 +31,7 @@
 {
 "name": "超音波加湿器 2.5L大容量",
 "price": 2499,
-"reviews": 6639,
+"reviews": 6647,
 "rating": 4.37,
 "url": "https://item.rakuten.co.jp/gracevally/grace-j1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -166,25 +166,13 @@
 {
 "name": "れんげ化粧水 140cc 生レモン果汁の化粧水",
 "price": 1200,
-"reviews": 10058,
+"reviews": 10066,
 "rating": 4.74,
 "url": "https://item.rakuten.co.jp/renngekesyousui/10000002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "大正12年から続くロングセラーのローション",
 "レモン精製液やビタミンCなどの成分を配合",
 "内容量は140ccで冷蔵庫の野菜室保存が必要"
-]
-},
-{
-"name": "自然由来ライン 化粧水",
-"price": 2950,
-"reviews": 3186,
-"rating": 4.72,
-"url": "https://item.rakuten.co.jp/anuajapan/anua00023/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"ドクダミや桃など多彩な種類から選べる",
-"肌タイプに合わせて使い分けられる",
-"韓国で製造されているスキンケアアイテム"
 ]
 },
 {
@@ -210,6 +198,18 @@
 "保存料や防腐剤不使用のアルコールフリー仕様",
 "顔や体だけでなく頭皮やパックにも使える大容量"
 ]
+},
+{
+"name": "オルナオーガニック化粧水 200ml",
+"price": 2300,
+"reviews": 1950,
+"rating": 4.58,
+"url": "https://item.rakuten.co.jp/tsurunishi/905b01mtmmcmf/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"コラーゲンやヒアルロン酸などの美容成分を配合",
+"合成香料不使用の日本製化粧水",
+"しっとりとしたうるおいを与える保湿仕様"
+]
 }
 ]
 ],
@@ -218,8 +218,8 @@
 [
 {
 "name": "マイクロファイバー フランネル 毛布 シングル",
-"price": 1580,
-"reviews": 11556,
+"price": 1380,
+"reviews": 11560,
 "rating": 4.59,
 "url": "https://item.rakuten.co.jp/dondon/mf-003/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -231,7 +231,7 @@
 {
 "name": "毛布 シングル セミダブル bon moment",
 "price": 2640,
-"reviews": 9180,
+"reviews": 9181,
 "rating": 4.62,
 "url": "https://item.rakuten.co.jp/angers/111778/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -243,7 +243,7 @@
 {
 "name": "西川 毛布 シングル 140×200cm 2枚合わせ",
 "price": 3980,
-"reviews": 8634,
+"reviews": 8636,
 "rating": 4.57,
 "url": "https://item.rakuten.co.jp/futon/838309/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -255,7 +255,7 @@
 {
 "name": "プレミアムマイクロファイバー 2枚合わせ毛布",
 "price": 4980,
-"reviews": 7556,
+"reviews": 7557,
 "rating": 4.5,
 "url": "https://item.rakuten.co.jp/niceday/mfm/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -272,7 +272,7 @@
 {
 "name": "電気毛布 敷き 丸洗い ダニ退治 山善",
 "price": 2980,
-"reviews": 4163,
+"reviews": 4164,
 "rating": 4.37,
 "url": "https://item.rakuten.co.jp/e-kurashi/1338101/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -284,7 +284,7 @@
 {
 "name": "電気毛布 掛け敷き ブランケット",
 "price": 12900,
-"reviews": 4144,
+"reviews": 4153,
 "rating": 4.55,
 "url": "https://item.rakuten.co.jp/hitidear/cozywave-g1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -294,27 +294,27 @@
 ]
 },
 {
+"name": "EPEIOS 電気毛布 掛け敷き ふわとろ毛布",
+"price": 8900,
+"reviews": 3668,
+"rating": 4.63,
+"url": "https://item.rakuten.co.jp/mpowjapan/gfeb013000/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"表面のラビットファー調と裏面のフランネルによるやわらかな肌触りだよ",
+"約2秒ですぐに温かくなる速暖機能と9段階の温度調節ができるよ",
+"コントローラーを外して本体を丸洗いできる抗菌防臭仕様だよ"
+]
+},
+{
 "name": "電気毛布 掛け敷き 洗える 電気ひざ掛け",
 "price": 9860,
-"reviews": 2969,
+"reviews": 2975,
 "rating": 4.63,
 "url": "https://item.rakuten.co.jp/itsube-souken/ppr-blanket/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "S・M・Lの3つのサイズから選べる",
 "細かな8段階の温度調節ができる",
 "丸洗いやダニ退治機能でお手入れできる"
-]
-},
-{
-"name": "電気毛布 日本製 敷き JBS401D",
-"price": 2970,
-"reviews": 2426,
-"rating": 4.52,
-"url": "https://item.rakuten.co.jp/lifejoy-shop/jbs401/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"腰から足元を重点的に温める頭寒足熱配線を採用している",
-"ポリ袋に入れて強で運転することで簡単にダニ退治ができる",
-"スライド式のコントローラーで細かな温度調節が可能である"
 ]
 }
 ]
@@ -335,9 +335,9 @@
 ]
 },
 {
-"name": "湯たんぽ 充電式",
+"name": "充電式 蓄熱式湯たんぽ カバー付",
 "price": 3560,
-"reviews": 978,
+"reviews": 981,
 "rating": 4.52,
 "url": "https://item.rakuten.co.jp/goodlifestyle/ts-gds-0085/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -347,9 +347,9 @@
 ]
 },
 {
-"name": "蓄熱式湯たんぽ 充電式 コードレス カバー付き",
+"name": "POCA+ 蓄熱式湯たんぽ 充電式 コードレス",
 "price": 1980,
-"reviews": 866,
+"reviews": 867,
 "rating": 4.52,
 "url": "https://item.rakuten.co.jp/creaswing/gds-311-0002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -361,7 +361,7 @@
 {
 "name": "湯たんぽ カバー付き お湯 1L 2L",
 "price": 1980,
-"reviews": 848,
+"reviews": 852,
 "rating": 4.67,
 "url": "https://item.rakuten.co.jp/creaswing/gds-311-0004/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -376,9 +376,9 @@
 "ヒーター",
 [
 {
-"name": "セラミックヒーター ファンヒーター 人感センサー",
+"name": "ヒーター 人感センサー 電気ストーブ 足元 オフィス",
 "price": 6999,
-"reviews": 14775,
+"reviews": 14776,
 "rating": 4.4,
 "url": "https://item.rakuten.co.jp/dondon/mdht-001/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -388,9 +388,21 @@
 ]
 },
 {
-"name": "パネルヒーター 足元ヒーター 折りたたみ デスク下",
+"name": "セラミックヒーター ファンヒーター 人感センサー",
+"price": 3277,
+"reviews": 7370,
+"rating": 4.36,
+"url": "https://item.rakuten.co.jp/enterb/hw-g1-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"スイッチを入れるとわずか2秒で熱風が出る",
+"約708gの軽量でコンパクトな本体サイズ",
+"転倒時や過熱時に自動で電源が切れる機能"
+]
+},
+{
+"name": "パネルヒーター 足元ヒーター 折りたたみ",
 "price": 8980,
-"reviews": 6918,
+"reviews": 6931,
 "rating": 4.5,
 "url": "https://item.rakuten.co.jp/auc-risecreation/y0721/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -402,25 +414,13 @@
 {
 "name": "アイリスオーヤマ セラミックヒーター 人感センサー",
 "price": 4880,
-"reviews": 4104,
+"reviews": 4106,
 "rating": 4.35,
 "url": "https://item.rakuten.co.jp/kadenrand/561248/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "スイッチを入れてから素早く温風が出る仕様",
 "重さ約2kgで持ち運びしやすい軽量設計",
 "安全装置として温度ヒューズや転倒スイッチ等を搭載"
-]
-},
-{
-"name": "石英管ヒーター 電気ストーブ",
-"price": 12480,
-"reviews": 2221,
-"rating": 4.49,
-"url": "https://item.rakuten.co.jp/exception5251/k-00012/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"足元をすぐにあたためる電気ストーブ",
-"持ち運びしやすいコンパクトな小型サイズ",
-"安全に使える転倒自動オフ機能を搭載"
 ]
 }
 ]
