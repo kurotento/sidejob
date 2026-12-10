@@ -1,5 +1,5 @@
 {
-"day": "2026-12-10",
+"day": "2026-12-11",
 "words": [
 [
 "加湿器",
@@ -7,7 +7,7 @@
 {
 "name": "ハイブリッド加湿器 大容量 5L 超音波式 加熱式",
 "price": 6780,
-"reviews": 12478,
+"reviews": 12504,
 "rating": 4.3,
 "url": "https://item.rakuten.co.jp/liberesta/aqua-m1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -19,7 +19,7 @@
 {
 "name": "加湿器 卓上 超音波 次亜塩素酸水対応 350ml",
 "price": 1880,
-"reviews": 10301,
+"reviews": 10325,
 "rating": 4.46,
 "url": "https://item.rakuten.co.jp/milicute-himawari/x06-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -31,7 +31,7 @@
 {
 "name": "超音波加湿器 2.5L大容量",
 "price": 2499,
-"reviews": 6647,
+"reviews": 6657,
 "rating": 4.37,
 "url": "https://item.rakuten.co.jp/gracevally/grace-j1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -41,15 +41,15 @@
 ]
 },
 {
-"name": "加湿器 小型 抗菌鋼片 おしゃれ 超音波",
-"price": 1980,
-"reviews": 4743,
-"rating": 4.2,
-"url": "https://item.rakuten.co.jp/daiwasangyou/p1shyjsq/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"name": "特許取得 大容量 6.5L ハイブリッド加湿器",
+"price": 12999,
+"reviews": 6161,
+"rating": 4.36,
+"url": "https://item.rakuten.co.jp/dondon/jxh-002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
-"おしゃれ",
-"卓上加湿器",
-"肌乾燥対策"
+"UVライトとヒーターによるW除菌機能を搭載している",
+"約6.5Lの大容量タンクで上部から簡単に給水できる",
+"12パターンの加湿量切り替えと自動加湿調整が可能"
 ]
 }
 ]
@@ -70,21 +70,9 @@
 ]
 },
 {
-"name": "ハンデコルテ 35g ハンドクリーム ネッククリーム",
-"price": 3080,
-"reviews": 998,
-"rating": 4.4,
-"url": "https://item.rakuten.co.jp/kewpie-blueflag/52439/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"手元と首元の両方に使える美容クリームだよ",
-"ヒアルロン酸やセラミドなどの保湿成分を配合しているよ",
-"乾燥による手荒れやガサガサを防ぎ、ツヤを与えるよ"
-]
-},
-{
 "name": "ファンケル ブライトニング＆エイジングケア",
 "price": 1100,
-"reviews": 894,
+"reviews": 895,
 "rating": 4.71,
 "url": "https://item.rakuten.co.jp/fancl-shop/3093-22/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -103,6 +91,18 @@
 "香水のような高級感のある香りが楽しめる",
 "リッチなコクで様々なテクスチャーがある",
 "好みに合わせて10種類から選べる"
+]
+},
+{
+"name": "オルナオーガニック ハンドクリーム",
+"price": 2200,
+"reviews": 751,
+"rating": 4.7,
+"url": "https://item.rakuten.co.jp/tsurunishi/905b072wnfzkl/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"コラーゲンやヒアルロン酸などの美容成分を配合",
+"25種の植物由来エキスで手肌を保湿する",
+"香料や着色料などを不使用とした無添加仕様"
 ]
 }
 ]
@@ -147,10 +147,10 @@
 ]
 },
 {
-"name": "ULRUB ウルラブ ボディクリーム 120g",
+"name": "ULRUB ボディクリーム 120g",
 "price": 3980,
-"reviews": 324,
-"rating": 4.53,
+"reviews": 325,
+"rating": 4.54,
 "url": "https://item.rakuten.co.jp/churacos/r_ulrub_cream_01/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "沖縄産ヨモギオイルや海シルトなどの成分を配合している",
@@ -166,7 +166,7 @@
 {
 "name": "れんげ化粧水 140cc 生レモン果汁の化粧水",
 "price": 1200,
-"reviews": 10066,
+"reviews": 10077,
 "rating": 4.74,
 "url": "https://item.rakuten.co.jp/renngekesyousui/10000002/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -188,18 +188,6 @@
 ]
 },
 {
-"name": "化粧水 月桃の泉 500ml 2本組 大容量",
-"price": 10044,
-"reviews": 2130,
-"rating": 4.59,
-"url": "https://item.rakuten.co.jp/mahou-soap/getto-izumi500/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"沖縄のシマ月桃から抽出した芳香蒸留水を100％使用",
-"保存料や防腐剤不使用のアルコールフリー仕様",
-"顔や体だけでなく頭皮やパックにも使える大容量"
-]
-},
-{
 "name": "オルナオーガニック化粧水 200ml",
 "price": 2300,
 "reviews": 1950,
@@ -210,6 +198,18 @@
 "合成香料不使用の日本製化粧水",
 "しっとりとしたうるおいを与える保湿仕様"
 ]
+},
+{
+"name": "クリニーク クラリファイング ローション 200ml",
+"price": 4400,
+"reviews": 1166,
+"rating": 4.72,
+"url": "https://item.rakuten.co.jp/clinique/67416kka01/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"洗顔で落としきれない古い角質を穏やかに取り除く",
+"肌タイプに合わせて選べる複数の種類を展開している",
+"次に使うスキンケアがなじみやすい状態に整える"
+]
 }
 ]
 ],
@@ -217,27 +217,15 @@
 "毛布",
 [
 {
-"name": "マイクロファイバー フランネル 毛布 シングル",
+"name": "毛布 シングル 140×200cm ブランケット 冬",
 "price": 1380,
-"reviews": 11560,
+"reviews": 11562,
 "rating": 4.59,
 "url": "https://item.rakuten.co.jp/dondon/mf-003/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "吸湿発熱素材で汗や蒸気を吸収して発熱する",
 "マイクロファイバーのフランネルで保温性を高めている",
 "洗濯機で丸洗いできて静電気防止加工も施されている"
-]
-},
-{
-"name": "毛布 シングル セミダブル bon moment",
-"price": 2640,
-"reviews": 9181,
-"rating": 4.62,
-"url": "https://item.rakuten.co.jp/angers/111778/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"本物のファーのようなふわとろな肌触り",
-"レギュラーとボリュームの2種類から選択可能",
-"ご自宅で洗濯機洗いが可能でお手入れ簡単"
 ]
 },
 {
@@ -263,6 +251,18 @@
 "HeatWarmの発熱効果が追加されている",
 "シングルからキングまでのサイズや種類がある"
 ]
+},
+{
+"name": "NERUS ふわとろ毛布",
+"price": 2980,
+"reviews": 5251,
+"rating": 4.72,
+"url": "https://item.rakuten.co.jp/t-interior/htc50/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"ポリエステルなどの素材を用いた6層構造の毛布",
+"自宅で洗濯できるお手入れしやすい仕様",
+"豊富なサイズやカラーのバリエーション"
+]
 }
 ]
 ],
@@ -272,7 +272,7 @@
 {
 "name": "電気毛布 敷き 丸洗い ダニ退治 山善",
 "price": 2980,
-"reviews": 4164,
+"reviews": 4166,
 "rating": 4.37,
 "url": "https://item.rakuten.co.jp/e-kurashi/1338101/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -284,7 +284,7 @@
 {
 "name": "電気毛布 掛け敷き ブランケット",
 "price": 12900,
-"reviews": 4153,
+"reviews": 4160,
 "rating": 4.55,
 "url": "https://item.rakuten.co.jp/hitidear/cozywave-g1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -294,21 +294,21 @@
 ]
 },
 {
-"name": "EPEIOS 電気毛布 掛け敷き ふわとろ毛布",
-"price": 8900,
-"reviews": 3668,
-"rating": 4.63,
-"url": "https://item.rakuten.co.jp/mpowjapan/gfeb013000/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"name": "電気毛布 ふわとろ 電気ブランケット",
+"price": 7760,
+"reviews": 3594,
+"rating": 4.5,
+"url": "https://item.rakuten.co.jp/ennshopstore/bx88pj/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
-"表面のラビットファー調と裏面のフランネルによるやわらかな肌触りだよ",
-"約2秒ですぐに温かくなる速暖機能と9段階の温度調節ができるよ",
-"コントローラーを外して本体を丸洗いできる抗菌防臭仕様だよ"
+"大判サイズでUSBやDC給電に対応",
+"65度までの速暖機能と3段階の温度調節",
+"抗菌除臭やダニ退治機能を搭載"
 ]
 },
 {
 "name": "電気毛布 掛け敷き 洗える 電気ひざ掛け",
 "price": 9860,
-"reviews": 2975,
+"reviews": 2987,
 "rating": 4.63,
 "url": "https://item.rakuten.co.jp/itsube-souken/ppr-blanket/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -323,7 +323,7 @@
 "湯たんぽ",
 [
 {
-"name": "湯たんぽ 杢 リバーシブルタイプ",
+"name": "湯たんぽ スタンダードボトルタイプ カバー付き",
 "price": 1600,
 "reviews": 2941,
 "rating": 4.54,
@@ -336,8 +336,8 @@
 },
 {
 "name": "充電式 蓄熱式湯たんぽ カバー付",
-"price": 3560,
-"reviews": 981,
+"price": 1760,
+"reviews": 982,
 "rating": 4.52,
 "url": "https://item.rakuten.co.jp/goodlifestyle/ts-gds-0085/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -361,7 +361,7 @@
 {
 "name": "湯たんぽ カバー付き お湯 1L 2L",
 "price": 1980,
-"reviews": 852,
+"reviews": 857,
 "rating": 4.67,
 "url": "https://item.rakuten.co.jp/creaswing/gds-311-0004/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -376,7 +376,7 @@
 "ヒーター",
 [
 {
-"name": "ヒーター 人感センサー 電気ストーブ 足元 オフィス",
+"name": "セラミックヒーター 人感センサー",
 "price": 6999,
 "reviews": 14776,
 "rating": 4.4,
@@ -388,21 +388,9 @@
 ]
 },
 {
-"name": "セラミックヒーター ファンヒーター 人感センサー",
-"price": 3277,
-"reviews": 7370,
-"rating": 4.36,
-"url": "https://item.rakuten.co.jp/enterb/hw-g1-1/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
-"chips": [
-"スイッチを入れるとわずか2秒で熱風が出る",
-"約708gの軽量でコンパクトな本体サイズ",
-"転倒時や過熱時に自動で電源が切れる機能"
-]
-},
-{
 "name": "パネルヒーター 足元ヒーター 折りたたみ",
 "price": 8980,
-"reviews": 6931,
+"reviews": 6943,
 "rating": 4.5,
 "url": "https://item.rakuten.co.jp/auc-risecreation/y0721/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
@@ -414,13 +402,25 @@
 {
 "name": "アイリスオーヤマ セラミックヒーター 人感センサー",
 "price": 4880,
-"reviews": 4106,
+"reviews": 4107,
 "rating": 4.35,
 "url": "https://item.rakuten.co.jp/kadenrand/561248/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
 "chips": [
 "スイッチを入れてから素早く温風が出る仕様",
 "重さ約2kgで持ち運びしやすい軽量設計",
 "安全装置として温度ヒューズや転倒スイッチ等を搭載"
+]
+},
+{
+"name": "石英管ヒーター 電気ストーブ",
+"price": 12480,
+"reviews": 2228,
+"rating": 4.49,
+"url": "https://item.rakuten.co.jp/exception5251/k-00012/?rafcid=wsc_i_is_7f5d0d61-104d-4980-92ee-a004c6c60d90",
+"chips": [
+"足元をすぐにあたためる電気ストーブ",
+"持ち運びしやすいコンパクトな小型サイズ",
+"安全に使える転倒自動オフ機能を搭載"
 ]
 }
 ]
