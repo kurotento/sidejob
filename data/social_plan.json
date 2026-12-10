@@ -12,7 +12,8 @@
     "kashiwa01:10000041",
     "mtgec-beauty:10002127",
     "yama-oatmeal-institute:10000024"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -21,7 +22,8 @@
    "text": "楽天 #PR\n食べ物の福袋 2027\n\n福袋 2027 特賞 Switch2 iPad ダイソン ズワイガニ 黒毛和牛…\n3,980円\n★3.7（レビュー20,483件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fotakaratuuhan%2F10009138%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -31,7 +33,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-11-01-single.jpg",
    "codes": [
     "seedcoms:10007533"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "budget",
@@ -43,7 +46,8 @@
     "auc-kaei-trading:10000740",
     "darkangel:10034443",
     "auc-kaei-trading:10000764"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -52,7 +56,8 @@
    "text": "楽天 #PR\n収納・日用品の人気どころを楽天ROOMに集めてます📦\n寝る前のお買い物チェックにどうぞ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -61,7 +66,8 @@
    "text": "楽天 #PR\n🎬1位は3,980円｜食べ物の福袋 人気TOP3【12/11】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-11-fuku-food.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
