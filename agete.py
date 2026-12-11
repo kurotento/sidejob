@@ -30,7 +30,11 @@ def slot2(day):
 
 def man(n):
     """レビュー件数を見出し用に丸める（23,456 → 2万、3,456 → 3000）."""
-    return f"{n // 10000}万" if n >= 10000 else f"{n // 1000 * 1000}"
+    if n >= 10000:
+        return f"{n // 10000}万"
+    if n >= 1000:
+        return f"{n // 1000 * 1000}"
+    return f"{n // 100 * 100}" if n >= 100 else ""  # 100件未満は件数を出さない
 
 
 HEAD = {  # 見出し（上の赤い1行、下の大きな2行）
@@ -174,7 +178,10 @@ def topic(cfg, day, group="main"):
     bubbles = {it["code"]: voices(it) for it in items}
     g = "fuku" if group == "main" and data.get("fuku") else group
     l1, l2 = HEAD[g]
-    l1 = l1.format(rv=man(min(it.get("reviews", 0) for it in items)), n=len(items))
+    rv = man(min(it.get("reviews", 0) for it in items))
+    if "{rv}" in l1 and not rv:
+        l1 = "楽天で大人気"  # 「レビュー0件超え」にならないように
+    l1 = l1.format(rv=rv, n=len(items))
     l2 = l2.format(n=len(items))
     furu = group == "furu"
     what = {"main": "楽天で買ってよかった神商品", "fuku": "楽天で買ってよかった福袋", "budget": "楽天の1000円台の神商品",
