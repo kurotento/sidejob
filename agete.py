@@ -57,6 +57,9 @@ def item_page(it):
     return f"https://item.rakuten.co.jp/{shop}/{iid}/"
 
 
+HOOK = ("復興支援", "先行予約", "2027年発送", "2027出荷", "お正月", "おせち", "年内配送", "年内発送", "シャインマスカット", "新米")
+
+
 def _pick(pool, used, n):
     from itemfilter import similar
     picks = []
@@ -79,9 +82,9 @@ def prepare_extra(day, budget, fcats):
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"day": day, "items": []}
     have = {x.get("group", "main") for x in data["items"]}
     used = {x["code"] for x in data["items"]}
-    for p in sorted(DIR.glob("20*.json"))[-15:]:  # 2週間は同じ商品を出さない
-        if not p.stem.endswith("reviews") and p != path:
-            used |= {x["code"] for x in json.loads(p.read_text(encoding="utf-8")).get("items", [])}
+    days = [p for p in sorted(DIR.glob("20*.json")) if not p.stem.endswith("reviews") and p != path]
+    for p in days[-14:]:  # 2週間は同じ商品を出さない（口コミのファイルを数えると1週間分しか見ず、8日ごとに同じ顔ぶれが出ていた）
+        used |= {x["code"] for x in json.loads(p.read_text(encoding="utf-8")).get("items", [])}
 
     def ok(it):
         return it.get("image") and (it.get("rating") or 0) >= 4.2 and not excluded(it)
@@ -103,6 +106,9 @@ def prepare_extra(day, budget, fcats):
         pool = [it for c in fcats for it in c.get("items", []) if it.get("reviews", 0) >= 50 and ok(it)]
         pool.sort(key=lambda x: -x.get("reviews", 0))
         picks = _pick(pool, used, EXTRA)
+        hot = [it for it in picks if any(w in it.get("name", "") for w in HOOK)]
+        if hot:  # 時期の話題がある品を先頭に（12/4 復興支援の米・12/8 先行予約のシャインマスカットが当たり）
+            picks = [hot[0]] + [it for it in picks if it is not hot[0]]
         if len(picks) >= MIN_ITEMS:
             data["items"] += [{**it, "group": "furu", "page": item_page(it)} for it in picks]
             added = True
