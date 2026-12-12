@@ -1,48 +1,48 @@
-2026-12-11 model=gemini-3.5-flash-lite 新規14件 / 対象15件
-kaisenshop:10011236: ルール違反または不完全な出力のため不採用
+2026-12-12 model=gemini-3.5-flash-lite 新規5件 / 対象5件
 
-2026-12-11 model=gemini-3.5-flash-lite 新規28件 / 対象29件
-anuajapan:10000466: ルール違反または不完全な出力のため不採用
-2026-12-11 model=gemini-3.5-flash-lite 新規1件 / 対象1件
+2026-12-12 model=gemini-3.5-flash-lite 新規27件 / 対象29件
+sumica:10000459: ルール違反または不完全な出力のため不採用
+aibeaute:10001248: ルール違反または不完全な出力のため不採用
+2026-12-12 model=gemini-3.5-flash-lite 新規2件 / 対象2件
 [food] 30件
-[beauty] 29件
+[beauty] 30件
 [appliances] 30件
 [interior] 30件
 [daily] 30件
 [baby] 30件
-[budget] 総合595件中 62件が条件に一致
+[budget] 総合600件中 55件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
-[names] 短い名前 新規76件 / 対象81件
+[names] 短い名前 新規89件 / 対象104件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規3件 / 対象13件
+[names] 短い名前 新規18件 / 対象21件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：マガジン（写真と明朝体の特集ページ）／声：冥鳴ひまり
-[shorts] shorts/2026-12-11-fuku-food.mp4 36秒 食べ物の福袋
-人気TOP3
-[shorts] shorts/2026-12-11-xmas-gift-her.mp4 37秒 女性へのクリスマス
-プレゼントTOP3
-[shorts] shorts/2026-12-11-agete-furu.mp4 59秒 ふるさと納税で
+[shorts] 作り：イラスト（集中線といらすとや／画像は手書きメモ風）／声：春日部つむぎ
+[shorts] shorts/2026-12-12-check.mp4 34秒 着る毛布を買う前に
+チェック3つ
+[shorts] shorts/2026-12-12-agete-budget.mp4 55秒 楽天でレビュー700件超え
+1000円台の神商品5選
+[shorts] shorts/2026-12-12-agete-furu.mp4 60秒 ふるさと納税で
 得しかない返礼品7選
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 60件・beauty 60件・appliances 59件・interior 60件・daily 59件・baby 60件・sweets 90件・bag 89件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 90件
-[room] 説明を取って紹介文を作成: 33/48件（検索の失敗 0件・説明なし 14件・残りは紹介文の検査で不採用）
+[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 90件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 40/51件（検索の失敗 0件・説明なし 11件・残りは紹介文の検査で不採用）
 [room] 男性向け 3件
-[room] 今日の動画の商品 3件・1000円台 7件・ほかのジャンル 12件・ふるさと納税 0件
+[room] 今日の動画の商品 2件・1000円台 3件・ほかのジャンル 17件・ふるさと納税 0件
 [room] 投稿リスト 22件
 [threads] 投稿 6本
 [pinterest] RSS に 3件追加
-[sns] Instagram 予約表に 5件追加
-[sns] Threads・Instagram 計画 7件
-[names] 短い名前 新規26件 / 対象32件
+[sns] Instagram 予約表に 0件追加
+[sns] Threads・Instagram 計画 1件
+[names] 短い名前 新規45件 / 対象53件
 [replies] 質問 43件
 [report] テーマ 3件
