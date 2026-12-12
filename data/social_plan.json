@@ -1,5 +1,85 @@
 {
- "day": "2026-12-12",
+ "day": "2026-12-13",
  "sale": [],
- "posts": []
+ "posts": [
+  {
+   "kind": "budget",
+   "time": "09:00",
+   "due": "2026-12-13T00:26:10.000Z",
+   "text": "楽天 #PR\n買い回りの1店舗に使える1000円台\n1️⃣がんばれ パンチ 子ザルの成長物… 1,760円（送料無料）\n2️⃣ONE PIECE magazi… 1,760円（送料無料）\n3️⃣裏起毛レギンス レディース リブ… 1,490円（送料無料）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#子ザルの成長物語 #カード付き同梱版 #リブレギンス",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-13-00-budget.png",
+   "codes": [
+    "book:22086377",
+    "book:21932945",
+    "darkangel:10036257"
+   ]
+  },
+  {
+   "kind": "alert",
+   "time": "12/13 12:15",
+   "due": "2026-12-13T02:59:29.000Z",
+   "text": "楽天 #PR\n雑貨・キッチンの福袋 2027\n\n福袋 食器 雑貨 箸 カトラリー お試し 箸カトラリー20点セット 福袋 202…\n2,027円\n★4.6（レビュー287件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkarinhonpo2951%2Fhuku-007%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "image": "",
+   "video": "",
+   "codes": []
+  },
+  {
+   "kind": "single",
+   "time": "13:30",
+   "due": "2026-12-13T04:46:10.000Z",
+   "text": "楽天 #PR\nレビュー4,000件超えの定番\n\nパンツ 元祖裏起毛 裏起毛 ニット デニム レディース フレアパンツ\n送料無料！（★4.1）\n穿くだけですっきりとしたシルエットが叶う、レディースのフレアパンツだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-darkangel-10036320.html\n#フレアパンツ",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-13-01-single.jpg",
+   "codes": [
+    "darkangel:10036320"
+   ]
+  },
+  {
+   "kind": "genre-beauty",
+   "time": "18:00",
+   "due": "2026-12-13T08:36:36.000Z",
+   "text": "楽天 #PR\n美容・コスメ・香水で今いちばん売れてるのはこの3つ\n1️⃣SPICARE V3 ファンデーション…（1位）\n2️⃣VT 大容量 パック 2種セット スージ…（2位）\n3️⃣スカルプD アイラッシュセラム クイーン…（3位）\n📌くわしくはプロフィールのリンクから\n#ファンデーション #パック",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-13-02-genre-beauty.png",
+   "codes": [
+    "supernice-store:10000012",
+    "vtcosmetic-official:10000829",
+    "angfa:10009857"
+   ]
+  },
+  {
+   "kind": "weekly",
+   "time": "12/13 19:10",
+   "due": "2026-12-13T10:20:36.000Z",
+   "text": "楽天 #PR\n保存版📌 今週の1000円台・送料無料 売れ筋TOP10\n買い回りの候補に使ってね\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #1000円台 #買い回り",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-13-weekly-budget.png",
+   "video": "",
+   "codes": []
+  },
+  {
+   "kind": "video",
+   "time": "12/13 20:30",
+   "due": "2026-12-13T11:35:34.000Z",
+   "text": "楽天 #PR\n🎬1位は2,027円｜雑貨の福袋 人気TOP3【12/13】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "image": "",
+   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-13-fuku-zakka.mp4",
+   "codes": []
+  },
+  {
+   "kind": "alert",
+   "time": "12/13 21:00",
+   "due": "2026-12-13T12:23:15.000Z",
+   "text": "楽天 #PR\n楽天ROOMを更新したよ✨\n今日ランキングに入っていたものを追加しました\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "image": "",
+   "video": "",
+   "codes": []
+  },
+  {
+   "kind": "weekly",
+   "time": "12/13 21:10",
+   "due": "2026-12-13T13:14:36.000Z",
+   "text": "楽天 #PR\n保存版📌 ふるさと納税 寄付1万円以下の人気返礼品TOP10\nレビューの多い定番から選べるよ\n👇\nhttps://kurotento.github.io/sidejob/furusato/price.html\n#ふるさと納税 #楽天ふるさと納税 #返礼品",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-13-weekly-furusato.png",
+   "video": "",
+   "codes": []
+  }
+ ]
 }
