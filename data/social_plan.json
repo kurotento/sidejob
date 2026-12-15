@@ -12,7 +12,8 @@
     "e-kurashi:10048739",
     "chihuahua:10000009",
     "netbaby:10018748"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -21,7 +22,8 @@
    "text": "楽天 #PR\n食べ物の福袋 2027\n\n福袋 2027 食品 スーパージャンボ福袋 在庫処分 バームクーヘン スイーツ…\n2,999円〜\n★4.5（レビュー1,630件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshitamachibaum%2Ffukubukuro%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -31,7 +33,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-16-01-single.jpg",
    "codes": [
     "book:22192516"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "budget",
@@ -43,7 +46,8 @@
     "book:22192491",
     "book:22192513",
     "book:22192488"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -52,7 +56,8 @@
    "text": "楽天 #PR\n🎬1位は2,999円〜｜食べ物の福袋 人気TOP3【12/16】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-16-fuku-food.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -61,7 +66,8 @@
    "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
