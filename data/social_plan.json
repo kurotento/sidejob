@@ -8,7 +8,8 @@
    "due": "2026-12-17T23:18:26.000Z",
    "text": "楽天 #PR\n今日は楽天のご愛顧感謝デー！\n会員ランクによってポイントが変わる日だよ\n（条件は楽天の公式ページで確認してね）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html",
    "image": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -17,7 +18,8 @@
    "text": "楽天 #PR\nクリスマスの飾りつけ\n\nAlsace(R) 正規品\n15,800円\n★4.7（レビュー6,166件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgbt-dko%2F25495%2F&link_type=hybrid_url\n#クリスマス #クリスマスツリー #クリスマス飾り #楽天購入品",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "risers",
@@ -29,7 +31,8 @@
     "bayeryakuhin:10000008",
     "mtgec-beauty:10002313",
     "biolucia:10000004"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -39,7 +42,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-18-02-single.jpg",
    "codes": [
     "kenkocom:12148912"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -48,7 +52,8 @@
    "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -57,7 +62,8 @@
    "text": "楽天 #PR\n🎬楽天で買ってよかった 福袋あげてけ【12/18】\nらんくまが30秒で紹介するよ\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #買い回り",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-18-agete.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
