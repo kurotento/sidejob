@@ -8,7 +8,8 @@
    "due": "2026-12-20T00:02:30.000Z",
    "text": "楽天 #PR\n今日は5と0のつく日！\n楽天カードで買う人はエントリーを忘れずに✍️\n（条件は楽天の公式ページで確認してね）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html",
    "image": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -17,7 +18,8 @@
    "text": "楽天 #PR\nコスメの福袋 2027\n\nYOLU 2027 福袋 12点セット カームナイトリペア リラックスナイトリペ…\n17,644円\n★4.9（レビュー122件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fyol140%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "risers",
@@ -29,7 +31,8 @@
     "mtgec-beauty:10002177",
     "seastar:10061658",
     "sk-ii:10003857"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -39,7 +42,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-20-02-single.jpg",
    "codes": [
     "darkangel:10036348"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "weekly",
@@ -48,7 +52,8 @@
    "text": "楽天 #PR\n保存版📌 今週の1000円台・送料無料 売れ筋TOP10\n買い回りの候補に使ってね\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#楽天 #楽天市場 #1000円台 #買い回り",
    "image": "https://kurotento.github.io/sidejob/social/2026-12-20-weekly-budget.png",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "weekly",
@@ -57,7 +62,8 @@
    "text": "楽天 #PR\n保存版📌 ふるさと納税 寄付1万円以下の人気返礼品TOP10\nレビューの多い定番から選べるよ\n👇\nhttps://kurotento.github.io/sidejob/furusato/price.html\n#ふるさと納税 #楽天ふるさと納税 #返礼品",
    "image": "https://kurotento.github.io/sidejob/social/2026-12-20-weekly-furusato.png",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -66,7 +72,8 @@
    "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -75,7 +82,8 @@
    "text": "楽天 #PR\n🎬1位は17,644円｜コスメの福袋 人気TOP3【12/20】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-20-fuku-cosme.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
