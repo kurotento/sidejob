@@ -11,7 +11,8 @@
    "due": "2026-12-22T00:05:06.000Z",
    "text": "楽天 #PR\nお買い物マラソン開催中！\n1ショップ1,000円以上の買い回りでポイント倍率が上がるやつ\n送料無料の1000円台、まとめてます\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#お買い物マラソン",
    "image": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -20,7 +21,8 @@
    "text": "楽天 #PR\n服の福袋 2027\n\n選べる福袋 レディース アウター 福袋 2027 服 新春福袋 中身がわかる セ…\n4,980円〜\n★4.3（レビュー775件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpokapokahappy%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "risers",
@@ -32,7 +34,8 @@
     "larocheposay:10000039",
     "rakuten24:11304301",
     "netbaby:10029457"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "single",
@@ -42,7 +45,8 @@
    "image": "https://kurotento.github.io/sidejob/social/2026-12-22-02-single.jpg",
    "codes": [
     "rakkenshop:10000003"
-   ]
+   ],
+   "scheduled": true
   },
   {
    "kind": "video",
@@ -51,7 +55,8 @@
    "text": "楽天 #PR\n🎬1位は4,980円〜｜服の福袋 人気TOP3【12/22】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "https://kurotento.github.io/sidejob/shorts/2026-12-22-fuku-fashion.mp4",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   },
   {
    "kind": "alert",
@@ -60,7 +65,8 @@
    "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
-   "codes": []
+   "codes": [],
+   "scheduled": true
   }
  ]
 }
