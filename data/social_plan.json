@@ -1,73 +1,66 @@
 {
- "day": "2026-12-21",
- "sale": [],
+ "day": "2026-12-22",
+ "sale": [
+  "お買い物マラソン",
+  "買い回り"
+ ],
  "posts": [
   {
-   "kind": "risers",
+   "kind": "event",
    "time": "09:00",
-   "due": "2026-12-21T00:40:20.000Z",
-   "text": "楽天 #PR\n昨日からぐんぐん順位が上がってる\n1️⃣エリクシール シュペリエル レチノパ…（26位UP）\n2️⃣セラミックヒーター ファンヒーター…（21位UP）\n3️⃣高反発マットレス 三つ折り 10cm…（10位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#エリクシール #セラミックヒーター #高反発マットレス",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-21-00-risers.png",
-   "codes": [
-    "yayoi-cosme:10014729",
-    "enterb:10000081",
-    "weiwei:10022083"
-   ],
-   "scheduled": true
+   "due": "2026-12-22T00:05:06.000Z",
+   "text": "楽天 #PR\nお買い物マラソン開催中！\n1ショップ1,000円以上の買い回りでポイント倍率が上がるやつ\n送料無料の1000円台、まとめてます\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html\n#お買い物マラソン",
+   "image": "",
+   "codes": []
   },
   {
    "kind": "alert",
-   "time": "12/21 12:15",
-   "due": "2026-12-21T02:59:10.000Z",
-   "text": "楽天 #PR\n食べ物の福袋 2027\n\n10万ポイントが抽選で当たる\n2,027円\n★4.4（レビュー21,027件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/22 12:15",
+   "due": "2026-12-22T02:51:20.000Z",
+   "text": "楽天 #PR\n服の福袋 2027\n\n選べる福袋 レディース アウター 福袋 2027 服 新春福袋 中身がわかる セ…\n4,980円〜\n★4.3（レビュー775件）\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpokapokahappy%2F&link_type=hybrid_url\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
    "video": "",
-   "codes": [],
-   "scheduled": true
+   "codes": []
+  },
+  {
+   "kind": "risers",
+   "time": "13:30",
+   "due": "2026-12-22T05:19:34.000Z",
+   "text": "楽天 #PR\n今これ急に売れてる📈\n1️⃣トーンアップUV 日焼け止め（20位UP）\n2️⃣ハロー ソフトパックティシュ… 1,280円（18位UP）\n3️⃣パンパース おやすみパンツ… 7,379円（14位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#日焼け止め #ソフトパックティシュ #パンパース #お買い物マラソン #買い回り",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-22-01-risers.png",
+   "codes": [
+    "larocheposay:10000039",
+    "rakuten24:11304301",
+    "netbaby:10029457"
+   ]
   },
   {
    "kind": "single",
-   "time": "13:30",
-   "due": "2026-12-21T05:01:57.000Z",
-   "text": "楽天 #PR\nレビュー3,000件超えの定番\n\n着るホカロン あったかインナー 長袖\n送料無料！（★4.5）\n「着るホカロン」のレディース用インナーは、寒い冬の日でも快適に過ごせるアイテムだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-renfrojapan-10000250.html\n#着るホカロン",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-21-01-single.jpg",
-   "codes": [
-    "renfrojapan:10000250"
-   ],
-   "scheduled": true
-  },
-  {
-   "kind": "budget",
    "time": "18:00",
-   "due": "2026-12-21T09:27:55.000Z",
-   "text": "楽天 #PR\n1000円台・送料無料で今売れてるやつ\n1️⃣キッチンたわし ステンレスたわし ス…（送料無料）\n2️⃣元祖裏起毛 デニム フレアパンツ 1,970円（送料無料）\n3️⃣水切りワイパー スクイージー ガラス…（送料無料）\n📌くわしくはプロフィールのリンクから\n#フレアパンツ #ミニモップ",
-   "image": "https://kurotento.github.io/sidejob/social/2026-12-21-02-budget.png",
+   "due": "2026-12-22T08:47:18.000Z",
+   "text": "楽天 #PR\nレビュー4,000件超えの定番\n\nサーティワン 1,000円\n1,000円、送料無料！（★4.7）\nこれは、日本国内のサーティワン アイスクリーム店舗で使える1000円分の楽券eギフトだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-rakkenshop-10000003.html\n#サーティワン #お買い物マラソン #買い回り",
+   "image": "https://kurotento.github.io/sidejob/social/2026-12-22-02-single.jpg",
    "codes": [
-    "angelingg:10001044",
-    "darkangel:10036320",
-    "angelingg:10001028"
-   ],
-   "scheduled": true
-  },
-  {
-   "kind": "alert",
-   "time": "12/21 21:00",
-   "due": "2026-12-21T11:58:39.000Z",
-   "text": "楽天 #PR\n楽天ROOMを更新したよ✨\n今日ランキングに入っていたものを追加しました\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
-   "image": "",
-   "video": "",
-   "codes": [],
-   "scheduled": true
+    "rakkenshop:10000003"
+   ]
   },
   {
    "kind": "video",
-   "time": "12/21 20:30",
-   "due": "2026-12-21T12:44:42.000Z",
-   "text": "楽天 #PR\n🎬1位は2,027円｜食べ物の福袋 人気TOP3【12/21】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
+   "time": "12/22 20:30",
+   "due": "2026-12-22T11:45:50.000Z",
+   "text": "楽天 #PR\n🎬1位は4,980円〜｜服の福袋 人気TOP3【12/22】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#福袋 #福袋2027 #福袋予約 #楽天購入品",
    "image": "",
-   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-21-fuku-food.mp4",
-   "codes": [],
-   "scheduled": true
+   "video": "https://kurotento.github.io/sidejob/shorts/2026-12-22-fuku-fashion.mp4",
+   "codes": []
+  },
+  {
+   "kind": "alert",
+   "time": "12/22 21:00",
+   "due": "2026-12-22T12:35:55.000Z",
+   "text": "楽天 #PR\n今日の売れ筋、楽天ROOMにもまとめたよ🛍\n1000円台・送料無料の買い回り候補はこちら\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "image": "",
+   "video": "",
+   "codes": []
   }
  ]
 }
