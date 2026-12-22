@@ -778,8 +778,8 @@ def plan(cfg, results, budget, descs, day, out_dir, fcats=None, videos=None):
             due = prev + dt.timedelta(minutes=MIN_GAP + rnd.randint(0, 15), seconds=rnd.randint(0, 59))
             it_["due"] = due.strftime(fmt)
         prev = due
-    for f in [*IMG_DIR.glob("*.png"), *IMG_DIR.glob("*.jpg")]:  # 3日より前の投稿画像は消す（投稿済みのため不要）
-        if f.name[:10] < (d - dt.timedelta(days=3)).isoformat():
+    for f in [*IMG_DIR.glob("*.png"), *IMG_DIR.glob("*.jpg")]:  # 7日より前の投稿画像は消す（失敗した投稿を数日後に出し直しても画像が残るように。12/22 3日→7日）
+        if f.name[:10] < (d - dt.timedelta(days=7)).isoformat():
             f.unlink()
     PLAN.write_text(json.dumps({"day": day, "sale": sale, "posts": items}, ensure_ascii=False, indent=1), encoding="utf-8")
     LOG.write_text(f"{day} 計画 {len(items)}件（セール判定: {sale or 'なし'} / 残り枠 {len(slots)} / 候補 {len(cands)}）\n",
