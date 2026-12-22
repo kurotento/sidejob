@@ -39,6 +39,10 @@ EXTRA_PAGES = (1, 2, 3)
 MEN_MAX = 5
 TARGET = 22            # ふるさと納税以外で、1日に出したい件数
 FURUSATO_PER_DAY = 5
+# 11〜12月に実際に売れたのは ROOM 経由の高めの品（ふるさと納税4万円・ベビー用品3万円・お酒6.8万円など。12/22 楽天の注文明細）
+HIGH_GENRES = ("baby", "food", "appliances", "beauty")
+HIGH_PER_DAY = 3
+HIGH_MIN, HIGH_MAX = 10001, 100000
 REPEAT_DAYS = 3  # room_list.json に残す日数（もう一度出さないかどうかは room_posted.json で決める）
 e = html.escape
 
@@ -110,6 +114,14 @@ def season_note(day, budget):
 
     d = dt.date.fromisoformat(day)
     notes = []
+    try:  # セールの予告（楽天の公式ページで確かめて data/sales.json に入れた回だけ）
+        import saleprev
+        s = saleprev.upcoming(day)
+        if s:
+            notes.append(f"📣 予告：楽天{s['name']}は{saleprev.sale.when(s['start'])}から（買い回りでポイント{s['kaimawari_say']}）。"
+                         "高めの品・ふるさと納税を先に投稿しておき、エントリーを先にすませるよう一言添える")
+    except Exception:  # noqa: BLE001
+        pass
     if "お買い物マラソン" in sale_tags([it["name"] for it in budget or []]):
         notes.append("🏃 お買い物マラソン中：1000円台の「あと1店舗」向けを優先して投稿")
     if d.day % 5 == 0:
@@ -261,7 +273,16 @@ def build(cfg, budget, descs, day, out_dir, save=True, fcats=None, fdescs=None, 
                 if it["code"] not in recent and fdescs.get(it["code"]) and not any(similar(it, o) for o in fpicks):
                     fpicks.append(it)
     furusato_codes = {it["code"] for it in fpicks}
-    picks = picks + fpicks
+    # 高めの品（1万円超）を数件。報酬の上限（1件1,000円）近くまで届くので、先頭に並べる
+    hpool = [it for g in HIGH_GENRES for it in (results or {}).get(g, [])
+             if it["code"] not in recent and HIGH_MIN <= it["price"] <= HIGH_MAX and it.get("reviews", 0) >= 50
+             and not excluded(it) and not any(similar(it, o) for o in picks + fpicks)]
+    hpool = pick_varied(hpool, HIGH_PER_DAY * 3)
+    descs = {**descs, **more_descs([it for it in hpool if not descs.get(it["code"])], cfg, day, limit=HIGH_PER_DAY * 3)}
+    hpicks = [it for it in hpool if descs.get(it["code"])][:HIGH_PER_DAY]
+    high_codes = {it["code"] for it in hpicks}
+    print(f"[room] 高めの品 {len(hpicks)}件")
+    picks = fpicks + hpicks + picks  # ふるさと納税・高めの品を先頭に（売れているのはこの種類）
     descs = {**descs, **fdescs}
     hist[day] = [it["code"] for it in picks]
     if save:
@@ -289,6 +310,9 @@ def build(cfg, budget, descs, day, out_dir, save=True, fcats=None, fdescs=None, 
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["日付", "商品名", "価格", "ROOM投稿画面", "コメント（コピーして使う）", "商品ページ"])
+    for note in season_note(day, budget):
+        if note.startswith("📣"):
+            w.writerow([day, note, "", "", "", ""])
     for r in rows:
         it = r["it"]
         w.writerow([day, short_name(it["name"], 50), it["price"], room_url(it["code"]),
@@ -296,7 +320,7 @@ def build(cfg, budget, descs, day, out_dir, save=True, fcats=None, fdescs=None, 
     (out_dir / "room-list.csv").write_text(buf.getvalue(), encoding="utf-8")
 
     cards = "".join(f"""<article class="c" id="i{n}"><img src="{e(r['it']['image'])}" alt="">
-<div><h2>{n + 1}. {'🎬今日の動画の商品｜' if r.get('theme') else ''}{e(short_name(r['it']['name'], 40))}</h2><p class="p">{('寄付額' + format(r['it']['price'], ',') + '円｜' + e(r['it']['shop'])) if r['it']['code'] in furusato_codes else format(r['it']['price'], ',') + ('円・送料無料' if r['it']['code'] in budget_codes else '円')}</p>
+<div><h2>{n + 1}. {'🎬今日の動画の商品｜' if r.get('theme') else ''}{'💴高めの品｜' if r['it']['code'] in high_codes else ''}{e(short_name(r['it']['name'], 40))}</h2><p class="p">{('寄付額' + format(r['it']['price'], ',') + '円｜' + e(r['it']['shop'])) if r['it']['code'] in furusato_codes else format(r['it']['price'], ',') + ('円・送料無料' if r['it']['code'] in budget_codes else '円')}</p>
 <textarea readonly>{e(r['comment'])}</textarea>
 <button onclick="go({n})">① コメントをコピーしてROOMを開く</button>
 <a class="sub" href="{e(r['it']['url'])}" target="_blank" rel="noopener">開けないときは商品ページから「ROOMに投稿」</a>
