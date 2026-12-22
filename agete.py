@@ -45,6 +45,31 @@ HEAD = {  # 見出し（上の赤い1行、下の大きな2行）
     "furu": ("ふるさと納税で", "得しかない\n返礼品{n}選"),
 }
 
+# ふるさと納税の見出しは日ごとに替える（同じ題名の回は 12/9〜13 に0〜27回。研究メモ I7）
+FURU_HEAD = [
+    ("ふるさと納税で", "得しかない\n返礼品{n}選"),
+    ("寄付{lo}円から", "ふるさと納税\n神返礼品{n}選"),
+    ("楽天ふるさと納税", "今いちばん\n選ばれてる{n}選"),
+    ("ふるさと納税", "迷ったら\nこの{n}品"),
+    ("ふるさと納税", "リピ確定の\n返礼品{n}選"),
+    ("レビュー{rv}件超え", "ふるさと納税\n鉄板{n}選"),
+]
+FURU_LAST = [  # 12/26〜31：2026年分は12/31まで（研究メモ J6）
+    ("年内に間に合う", "ふるさと納税\n駆け込み{n}選"),
+    ("最後の駆け込み", "ふるさと納税\n返礼品{n}選"),
+]
+FURU_NEW = [  # 1/1〜：新しい年の分のはじまり
+    ("{y}年分スタート", "ふるさと納税\n最初の{n}選"),
+    ("今年の1発目は", "ふるさと納税\n鉄板{n}選"),
+]
+
+
+def furu_head(day):
+    d = dt.date.fromisoformat(day)
+    md = day[5:]
+    heads = FURU_LAST if "12-26" <= md <= "12-31" else FURU_NEW if md <= "01-15" else FURU_HEAD
+    return heads[d.toordinal() % len(heads)]
+
 
 def read_sec(txt):
     """吹き出し1つを読み終える時間（11/19 黒さま「読む時間がないぐらい早すぎる」）."""
@@ -183,11 +208,12 @@ def topic(cfg, day, group="main"):
     items = list(reversed(items[:N]))  # 最下位（レビューの少ないほう）から1位の順に並べる
     bubbles = {it["code"]: voices(it) for it in items}
     g = "fuku" if group == "main" and data.get("fuku") else group
-    l1, l2 = HEAD[g]
+    l1, l2 = furu_head(day) if g == "furu" else HEAD[g]
     rv = man(min(it.get("reviews", 0) for it in items))
     if "{rv}" in l1 and not rv:
-        l1 = "楽天で大人気"  # 「レビュー0件超え」にならないように
-    l1 = l1.format(rv=rv, n=len(items))
+        l1 = "楽天で大人気" if g != "furu" else "ふるさと納税"  # 「レビュー0件超え」にならないように
+    lo = min(it.get("price", 0) for it in items)
+    l1 = l1.format(rv=rv, n=len(items), lo=f"{lo:,}", y=day[:4])
     l2 = l2.format(n=len(items))
     furu = group == "furu"
     what = {"main": "楽天で買ってよかった神商品", "fuku": "楽天で買ってよかった福袋", "budget": "楽天の1000円台の神商品",
