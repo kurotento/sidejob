@@ -1683,7 +1683,42 @@ def build(cfg, results, budget, fcats, day, out_dir, log):
             log.append(f"[shorts] 失敗 {t['title']}: {ex}")
     SPOKEN_CACHE.write_text(json.dumps(reading, ensure_ascii=False, indent=0), encoding="utf-8")
     page(made, day, out_dir)
+    try:
+        keep_old_videos(cfg, day, out_dir, log)
+    except Exception as ex:  # noqa: BLE001
+        log.append(f"[shorts] 前の日の動画の持ち越しに失敗: {ex}")
     return made
+
+
+KEEP_DAYS = 7
+
+
+def keep_old_videos(cfg, day, out_dir, log):
+    """前の日までの動画を公開中のサイトから取ってきて、7日分を公開に残す.
+
+    公開は毎日作り直すので、そのままだと前の日の動画が消え、Buffer で失敗した投稿を
+    次の日に出し直すと動画が見つからず失敗する（12/22 食べ物の福袋TOP3）。一覧は shorts/keep.json."""
+    import urllib.request
+    sdir = out_dir / "shorts"
+    sdir.mkdir(parents=True, exist_ok=True)
+    base = cfg["base_url"].rstrip("/") + "/shorts/"
+    cutoff = (dt.date.fromisoformat(day) - dt.timedelta(days=KEEP_DAYS - 1)).isoformat()
+    try:
+        old = json.loads(urllib.request.urlopen(base + "keep.json", timeout=30).read())
+    except Exception:  # noqa: BLE001  初回や取れないときは今日の分だけ
+        old = []
+    got = 0
+    for name in old:
+        if name[:10] < cutoff or (sdir / name).exists():
+            continue
+        try:
+            (sdir / name).write_bytes(urllib.request.urlopen(base + name, timeout=120).read())
+            got += 1
+        except Exception:  # noqa: BLE001
+            pass
+    keep = sorted(f.name for f in sdir.glob("*.mp4") if f.name[:10] >= cutoff)
+    (sdir / "keep.json").write_text(json.dumps(keep, ensure_ascii=False), encoding="utf-8")
+    log.append(f"[shorts] 前の日の動画を{got}本持ち越し（公開に{len(keep)}本）")
 
 
 def page(made, day, out_dir):
