@@ -107,6 +107,25 @@ def build(cfg, budget, results, day, out_dir):
     items = pick(budget, results, day)
     (out_dir / "story").mkdir(parents=True, exist_ok=True)
     cards = ""
+    import saleprev
+    pre, news = None, []
+    try:  # セールの先回り（予告）カードと、公式ページに次の回が出たお知らせ
+        pre = saleprev.upcoming(day)
+        news = saleprev.official_news(day)
+    except Exception as ex:  # noqa: BLE001
+        print(f"[story] セール予告 失敗: {ex}")
+    for nm in news:
+        cards += (f'<div style="background:#fff3cd;border-radius:8px;padding:12px;margin:0 0 12px;font-size:.9rem">'
+                  f'⚠ 楽天の公式ページに次の「{e(nm)}」の案内が出ています。日程と倍率を公式ページで確かめて data/sales.json に入れてください'
+                  f'（入れると、始まる{saleprev.LEAD_DAYS}日前から予告のストーリーがここに出ます）。</div>')
+    if pre:
+        name = f"story/{day}-sale.jpg"
+        saleprev.make_image(pre, out_dir / name)
+        cards += f"""<article class="c"><img src="{e(name)}" alt="">
+<h2>予告：楽天{e(pre['name'])}（{e(saleprev.sale.when(pre['start']))}から）</h2>
+<a class="b" href="{e(name)}" download="story-{day}-sale.jpg">① 画像を保存</a>
+<button class="b" data-u="{e(saleprev.entry_link(pre))}">② リンクをコピー</button>
+<a class="b" href="instagram://story-camera">③ Instagram を開く</a></article>"""
     for n, it in enumerate(items):
         name = f"story/{day}-{n + 1}.jpg"
         make_image(it, out_dir / name, THEMES[n % len(THEMES)])
