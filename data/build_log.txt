@@ -1,5 +1,7 @@
-2026-12-23 model=gemini-3.5-flash-lite 新規5件 / 対象6件
-book:22192529: HTTP 503 {
+2026-12-24 model=gemini-3.5-flash-lite 新規9件 / 対象9件
+
+2026-12-24 model=gemini-3.5-flash-lite 新規27件 / 対象31件
+creaswing:10000693: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -7,12 +9,18 @@ book:22192529: HTTP 503 {
   }
 }
 
+masuyone:10000861: ルール違反または不完全な出力のため不採用
+shiseidomen:10000066: ルール違反または不完全な出力のため不採用
+lindt-chocolate:10000528: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-2026-12-23 model=gemini-3.5-flash-lite 新規25件 / 対象27件
-elife365:10001382: ルール違反または不完全な出力のため不採用
-tansu:10055432: ルール違反または不完全な出力のため不採用
-2026-12-23 model=gemini-3.5-flash-lite 新規6件 / 対象7件
-sfd-ymt:10000345: ルール違反または不完全な出力のため不採用
+2026-12-24 model=gemini-3.5-flash-lite 新規5件 / 対象6件
+kanisho:10001362: ルール違反または不完全な出力のため不採用
 
 [food] 30件
 [beauty] 30件
@@ -20,45 +28,46 @@ sfd-ymt:10000345: ルール違反または不完全な出力のため不採用
 [interior] 30件
 [daily] 30件
 [baby] 30件
-[budget] 総合599件中 62件が条件に一致
+[budget] 総合598件中 48件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
 [names] gemini-3.5-flash-lite 失敗: HTTP Error 503: Service Unavailable
 [names] gemini-3.8-flash 失敗: HTTP Error 503: Service Unavailable
-[names] gemini-3.5-flash-lite 失敗: HTTP Error 503: Service Unavailable
-[names] 短い名前 新規20件 / 対象60件
+[names] 短い名前 新規35件 / 対象67件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規14件 / 対象17件
+[names] 短い名前 新規17件 / 対象18件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：マガジン（写真と明朝体の特集ページ）／声：冥鳴ひまり
-[shorts] shorts/2026-12-23-fuku-zakka.mp4 36秒 雑貨の福袋
-人気TOP3
-[shorts] shorts/2026-12-23-agete-monster.mp4 58秒 楽天でレビュー1万件超え
-怪物級の神商品6選
-[shorts] shorts/2026-12-23-furusato-season.mp4 38秒 年末年始に
-ふるさと納税のかに
-[shorts] 前の日の動画を0本持ち越し（公開に3本）
+[shorts] 作り：イラスト（集中線といらすとや／画像は手書きメモ風）／声：春日部つむぎ
+[shorts] shorts/2026-12-24-agete.mp4 59秒 楽天で買ってよかった
+福袋あげてけ
+[shorts] shorts/2026-12-24-agete-budget.mp4 59秒 楽天でレビュー4000件超え
+1000円台の神商品7選
+[shorts] shorts/2026-12-24-agete-furu.mp4 60秒 ふるさと納税で
+得しかない返礼品7選
+[shorts] 前の日の動画を3本持ち越し（公開に6本）
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 59件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 90件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 88件・liquor 90件
-[room] 説明を取って紹介文を作成: 36/54件（検索の失敗 0件・説明なし 18件・残りは紹介文の検査で不採用）
-[room] 説明を取って紹介文を作成: 6/9件（検索の失敗 0件・説明なし 2件・残りは紹介文の検査で不採用）
+[room] 追加の候補: food 59件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 89件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 34/52件（検索の失敗 0件・説明なし 14件・残りは紹介文の検査で不採用）
+[room] 説明を取って紹介文を作成: 8/9件（検索の失敗 0件・説明なし 0件・残りは紹介文の検査で不採用）
 [room] 高めの品 3件
 [room] 男性向け 4件
-[room] 今日の動画の商品 3件・1000円台 0件・ほかのジャンル 22件・ふるさと納税 0件
+[room] 今日の動画の商品 0件・1000円台 2件・ほかのジャンル 23件・ふるさと納税 0件
 [room] 投稿リスト 25件
-[threads] 投稿 5本
+[threads] 投稿 6本
 [pinterest] RSS に 3件追加
 [sns] Instagram 予約表に 5件追加
-[sns] Threads・Instagram 計画 7件
-[names] 短い名前 新規12件 / 対象13件
+[sns] Threads・Instagram 計画 6件
+[names] gemini-3.5-flash-lite 失敗: HTTP Error 503: Service Unavailable
+[names] gemini-3.8-flash 失敗: HTTP Error 503: Service Unavailable
+[names] 短い名前 新規0件 / 対象6件
 [replies] 質問 43件
 [report] テーマ 4件
