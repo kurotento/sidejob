@@ -28,6 +28,23 @@ def slot2(day):
     return "budget" if dt.date.fromisoformat(day).toordinal() % 2 == 0 else "monster"
 
 
+# 3本目の枠：12/31 まではふるさと納税。1/1 から冬の売れ筋、1/25〜2/14 はバレンタイン（12/24 黒さま）
+SEASON_WORDS = {
+    "winter": ("加湿器", "電気毛布", "ヒーター", "湯たんぽ", "暖房", "あったか", "裏起毛", "保湿", "ハンドクリーム", "リップ",
+               "ネックウォーマー", "こたつ", "毛布", "発熱", "防寒", "手袋", "乾燥", "ブランケット", "ルームシューズ"),
+    "valentine": ("バレンタイン", "チョコ"),
+}
+
+
+def slot3(day):
+    d = day[5:]
+    if day < "2027-01-01" or d >= "03-01":  # 3月からは未定（花粉・新生活は別に決める）。それまではふるさと納税
+        return "furu"
+    if "01-25" <= d <= "02-14":
+        return "valentine"
+    return "winter"
+
+
 def man(n):
     """レビュー件数を見出し用に丸める（23,456 → 2万、3,456 → 3000）."""
     if n >= 10000:
@@ -43,6 +60,8 @@ HEAD = {  # 見出し（上の赤い1行、下の大きな2行）
     "budget": ("楽天でレビュー{rv}件超え", "1000円台の\n神商品{n}選"),
     "monster": ("楽天でレビュー{rv}件超え", "怪物級の\n神商品{n}選"),
     "furu": ("ふるさと納税で", "得しかない\n返礼品{n}選"),
+    "winter": ("楽天でレビュー{rv}件超え", "冬の神アイテム\n{n}選"),
+    "valentine": ("楽天でレビュー{rv}件超え", "バレンタイン\nチョコ{n}選"),
 }
 
 # ふるさと納税の見出しは日ごとに替える（同じ題名の回は 12/9〜13 に0〜27回。研究メモ I7）
@@ -97,7 +116,7 @@ def _pick(pool, used, n):
     return picks
 
 
-def prepare_extra(day, budget, fcats):
+def prepare_extra(day, budget, fcats, results=None, base_url=""):
     """2本目（1000円台／レビューの多い怪物級）と3本目（ふるさと納税）の候補を data/agete/<day>.json に足す.
 
     items に group を付ける（無いものは main）。Muse には全部まとめて口コミを頼む（tools/agete_muse.py）。"""
@@ -127,7 +146,32 @@ def prepare_extra(day, budget, fcats):
             data["items"] += [{**it, "group": g, "page": item_page(it)} for it in picks]
             used |= {x["code"] for x in picks}
             added = True
-    if "furu" not in have and fcats:
+    g3 = slot3(day)
+    if g3 != "furu" and g3 not in have:  # 冬の売れ筋・バレンタイン：全ジャンルのランキングから名前で拾う
+        words = SEASON_WORDS[g3]
+        seen, pool = set(), []
+        extra = []
+        if g3 == "valentine" and base_url:  # チョコはサイトのジャンルにないので、スイーツのランキングを取る
+            from build import fetch_ranking
+            for page in (1, 2):
+                try:
+                    extra += fetch_ranking(551167, base_url, page=page)
+                except Exception as ex:  # noqa: BLE001
+                    print(f"[agete] スイーツ {page}ページ目: 取得失敗 {ex}")
+        for it in extra + [x for lst in (results or {}).values() for x in lst] + list(budget or []):
+            if it["code"] in seen:
+                continue
+            seen.add(it["code"])
+            if it.get("reviews", 0) >= 100 and ok(it) and any(w in it.get("name", "") for w in words):
+                pool.append(it)
+        pool.sort(key=lambda x: -x.get("reviews", 0))
+        picks = _pick(pool, used, EXTRA)
+        if len(picks) >= MIN_ITEMS:
+            data["items"] += [{**it, "group": g3, "page": item_page(it)} for it in picks]
+            added = True
+        else:
+            print(f"[agete] {g3} の候補が{len(picks)}件で足りない")
+    if g3 == "furu" and "furu" not in have and fcats:
         pool = [it for c in fcats for it in c.get("items", []) if it.get("reviews", 0) >= 50 and ok(it)]
         pool.sort(key=lambda x: -x.get("reviews", 0))
         picks = _pick(pool, used, EXTRA)
@@ -217,10 +261,11 @@ def topic(cfg, day, group="main"):
     l2 = l2.format(n=len(items))
     furu = group == "furu"
     what = {"main": "楽天で買ってよかった神商品", "fuku": "楽天で買ってよかった福袋", "budget": "楽天の1000円台の神商品",
-            "monster": "楽天でレビューの多い怪物級の神商品", "furu": "楽天ふるさと納税で得しかない返礼品"}[g]
+            "monster": "楽天でレビューの多い怪物級の神商品", "furu": "楽天ふるさと納税で得しかない返礼品",
+            "winter": "楽天で冬に売れている神アイテム", "valentine": "楽天で人気のバレンタインチョコ"}[g]
     return dict(key="agete" if group == "main" else f"agete-{group}", kind="agete", group=g, fuku=g == "fuku",
                 theme="green" if furu else "red", title=f"{l1}\n{l2.replace(chr(10), '')}", l1=l1, l2=l2,
-                tag="ふるさと納税" if furu else ("1000円台" if g == "budget" else "楽天購入品"),
+                tag="ふるさと納税" if furu else {"budget": "1000円台", "winter": "冬の売れ筋", "valentine": "バレンタイン"}.get(g, "楽天購入品"),
                 label="寄付額" if furu else "楽天の価格",
                 items=[(it, f"第{len(items) - i}位") for i, it in enumerate(items)],
                 labels={i + 1: f"第{len(items) - i}位" for i in range(len(items))},

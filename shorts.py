@@ -1535,7 +1535,7 @@ def topics(cfg, results, budget, fcats, day):
                         items=[(it, "送料無料") for it in picks],
                         what="楽天で今売れている、1000円台で送料無料の商品",
                         fact=lambda it: f"送料無料で{price_say(it)}"))
-    a3 = agete.topic(cfg, day, "furu")  # 3本目：ふるさと納税もあげてけ型（11/29〜）。口コミが揃わない日は今までの型
+    a3 = agete.topic(cfg, day, agete.slot3(day))  # 3本目（1/1〜冬の売れ筋、1/25〜2/14バレンタイン、12/24 黒さま）：ふるさと納税もあげてけ型（11/29〜）。口コミが揃わない日は今までの型
     if a3:
         out.append(a3)
     ft = furusato_topic(cfg, fcats, day) if fcats and not a3 else None  # ふるさと納税は問いかけのある型を日替わりで（TOP3は作れないときだけ）
