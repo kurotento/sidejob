@@ -30,10 +30,20 @@ def slot2(day):
 
 # 3本目の枠：12/31 まではふるさと納税。1/1 から冬の売れ筋、1/25〜2/14 はバレンタイン（12/24 黒さま）
 SEASON_WORDS = {
-    "winter": ("加湿器", "電気毛布", "ヒーター", "湯たんぽ", "暖房", "あったか", "裏起毛", "保湿", "ハンドクリーム", "リップ",
+    "winter": ("布団", "敷きパッド", "加湿器", "電気毛布", "ヒーター", "湯たんぽ", "暖房", "あったか", "裏起毛", "保湿", "ハンドクリーム", "リップ",
                "ネックウォーマー", "こたつ", "毛布", "発熱", "防寒", "手袋", "乾燥", "ブランケット", "ルームシューズ"),
     "valentine": ("バレンタイン", "チョコ"),
 }
+# 冬の枠の値段（12/24 黒さま）：小物は3000〜5000円、暖を取る布団・暖房などは1〜2万円。どちらも人気のもの
+WINTER_BIG = ("布団", "ふとん", "毛布", "電気毛布", "こたつ", "ヒーター", "暖房", "敷きパッド", "敷パッド", "加湿器")
+WINTER_SMALL_PRICE = (3000, 5000)
+WINTER_BIG_PRICE = (10000, 20000)
+
+
+def winter_price_ok(it):
+    p, name = it.get("price", 0), it.get("name", "")
+    lo, hi = WINTER_BIG_PRICE if any(w in name for w in WINTER_BIG) else WINTER_SMALL_PRICE
+    return lo <= p <= hi
 
 
 def slot3(day):
@@ -151,18 +161,26 @@ def prepare_extra(day, budget, fcats, results=None, base_url=""):
         words = SEASON_WORDS[g3]
         seen, pool = set(), []
         extra = []
-        if g3 == "valentine" and base_url:  # チョコはサイトのジャンルにないので、スイーツのランキングを取る
+        # サイトのランキング（各ジャンル30件）だけでは足りないので、もっと深く取る
+        # バレンタイン：スイーツ。冬：総合・寝具インテリア・家電・美容の2〜4ページ目（値段で絞ると1ページ目だけでは6件だった）
+        want = [(551167, p) for p in (1, 2)] if g3 == "valentine" else \
+            [(None, p) for p in (1, 2, 3)] + [(gid, p) for gid in (100804, 562637, 100939) for p in (2, 3, 4)]
+        if base_url:
             from build import fetch_ranking
-            for page in (1, 2):
+            import time
+            for gid, page in want:
+                time.sleep(1.1)  # 楽天APIは1秒に1回まで
                 try:
-                    extra += fetch_ranking(551167, base_url, page=page)
+                    extra += fetch_ranking(gid, base_url, page=page)
                 except Exception as ex:  # noqa: BLE001
-                    print(f"[agete] スイーツ {page}ページ目: 取得失敗 {ex}")
+                    print(f"[agete] {g3} ジャンル{gid} {page}ページ目: 取得失敗 {ex}")
         for it in extra + [x for lst in (results or {}).values() for x in lst] + list(budget or []):
             if it["code"] in seen:
                 continue
             seen.add(it["code"])
             if it.get("reviews", 0) >= 100 and ok(it) and any(w in it.get("name", "") for w in words):
+                if g3 == "winter" and not winter_price_ok(it):
+                    continue
                 pool.append(it)
         pool.sort(key=lambda x: -x.get("reviews", 0))
         picks = _pick(pool, used, EXTRA)
