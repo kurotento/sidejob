@@ -1,9 +1,4 @@
 {
-"2026-11-24": [
-"renfrojapan:10000244",
-"t-interior:10000256",
-"cottontown:10000297"
-],
 "2026-11-25": [
 "rakuten24:11310814",
 "auc-kaei-trading:10000740",
@@ -153,5 +148,10 @@
 "velus:10000120",
 "e-kurashi:10048736",
 "kaihyaku:10007195"
+],
+"2026-12-25": [
+"rakutenoriginal-daily:10000000",
+"t-interior:10000256",
+"rakuten24:11228829"
 ]
 }
