@@ -1,9 +1,4 @@
 {
-"2026-11-25": [
-"rakuten24:11310814",
-"auc-kaei-trading:10000740",
-"rakuten24:11128644"
-],
 "2026-11-26": [
 "darkangel:10036320",
 "aooka:10000433",
@@ -153,5 +148,10 @@
 "rakutenoriginal-daily:10000000",
 "t-interior:10000256",
 "rakuten24:11228829"
+],
+"2026-12-26": [
+"scope:10005932",
+"auc-kaei-trading:10000740",
+"rakuten24:11128644"
 ]
 }

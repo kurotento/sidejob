@@ -1,9 +1,49 @@
-2026-12-25 model=gemini-3.5-flash-lite 新規6件 / 対象6件
+2026-12-26 model=gemini-3.5-flash-lite 新規2件 / 対象3件
+fine-kagaku:10000977: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-2026-12-25 model=gemini-3.5-flash-lite 新規26件 / 対象28件
-lecdirect:10002707: ルール違反または不完全な出力のため不採用
-auc-kaei-trading:10000762: ルール違反または不完全な出力のため不採用
-2026-12-25 model=gemini-3.5-flash-lite 新規4件 / 対象4件
+
+2026-12-26 model=gemini-3.5-flash-lite 新規22件 / 対象26件
+yubico:10000007: ルール違反または不完全な出力のため不採用
+stylife:16042911: ルール違反または不完全な出力のため不採用
+angelingg:10001000: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+ritafoods:10000065: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+2026-12-26 model=gemini-3.5-flash-lite 新規4件 / 対象6件
+kouragumi:10000477: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+plywood:10022493: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 
 [food] 30件
 [beauty] 30件
@@ -11,42 +51,42 @@ auc-kaei-trading:10000762: ルール違反または不完全な出力のため�
 [interior] 30件
 [daily] 30件
 [baby] 30件
-[budget] 総合597件中 60件が条件に一致
+[budget] 総合598件中 43件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
-[names] 短い名前 新規68件 / 対象70件
+[names] 短い名前 新規56件 / 対象63件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規3件 / 対象14件
+[names] 短い名前 新規34件 / 対象35件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：まとめ（黒帯タイトルと順位一覧／画像は速報風）／声：No.7
-[shorts] shorts/2026-12-25-fuku-cosme.mp4 35秒 コスメの福袋
-人気TOP3
-[shorts] shorts/2026-12-25-budget.mp4 29秒 1000円台・送料無料
-売れ筋TOP3
-[shorts] shorts/2026-12-25-agete-furu.mp4 59秒 寄付6,500円から
-ふるさと納税神返礼品7選
-[shorts] 前の日の動画を6本持ち越し（公開に9本）
+[shorts] 作り：ポップ（らんくまのランキング）／声：ずんだもん
+[shorts] shorts/2026-12-26-agete.mp4 60秒 楽天で買ってよかった
+福袋あげてけ
+[shorts] shorts/2026-12-26-agete-budget.mp4 59秒 楽天でレビュー1000件超え
+1000円台の神商品7選
+[shorts] shorts/2026-12-26-agete-furu.mp4 60秒 年内に間に合う
+ふるさと納税駆け込み7選
+[shorts] 前の日の動画を9本持ち越し（公開に12本）
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 60件・beauty 59件・appliances 59件・interior 60件・daily 58件・baby 60件・sweets 87件・bag 90件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 89件
-[room] 説明を取って紹介文を作成: 35/49件（検索の失敗 0件・説明なし 12件・残りは紹介文の検査で不採用）
-[room] 説明を取って紹介文を作成: 9/9件（検索の失敗 0件・説明なし 0件・残りは紹介文の検査で不採用）
+[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 88件・bag 90件・kitchen 90件・pet 90件・mens 89件・pc 88件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 33/53件（検索の失敗 0件・説明なし 16件・残りは紹介文の検査で不採用）
+[room] 説明を取って紹介文を作成: 6/9件（検索の失敗 0件・説明なし 1件・残りは紹介文の検査で不採用）
 [room] 高めの品 3件
-[room] 男性向け 3件
-[room] 今日の動画の商品 1件・1000円台 5件・ほかのジャンル 19件・ふるさと納税 0件
+[room] 男性向け 2件
+[room] 今日の動画の商品 0件・1000円台 1件・ほかのジャンル 24件・ふるさと納税 0件
 [room] 投稿リスト 25件
 [threads] 投稿 6本
 [pinterest] RSS に 3件追加
-[sns] Instagram 予約表に 4件追加
-[sns] Threads・Instagram 計画 7件
-[names] 短い名前 新規29件 / 対象30件
+[sns] Instagram 予約表に 5件追加
+[sns] Threads・Instagram 計画 6件
+[names] 短い名前 新規24件 / 対象25件
 [replies] 質問 43件
 [report] テーマ 4件
