@@ -1,5 +1,9 @@
-2026-12-26 model=gemini-3.5-flash-lite 新規2件 / 対象3件
-fine-kagaku:10000977: HTTP 503 {
+2026-12-27 model=gemini-3.5-flash-lite 新規0件 / 対象1件
+e-zakka-one:10000563: ルール違反または不完全な出力のため不採用
+
+2026-12-27 model=gemini-3.5-flash-lite 新規26件 / 対象30件
+e-zakka-one:10000563: ルール違反または不完全な出力のため不採用
+kogetsu:10000478: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -7,11 +11,7 @@ fine-kagaku:10000977: HTTP 503 {
   }
 }
 
-
-2026-12-26 model=gemini-3.5-flash-lite 新規22件 / 対象26件
-yubico:10000007: ルール違反または不完全な出力のため不採用
-stylife:16042911: ルール違反または不完全な出力のため不採用
-angelingg:10001000: HTTP 503 {
+masuyone:10000358: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -19,7 +19,7 @@ angelingg:10001000: HTTP 503 {
   }
 }
 
-ritafoods:10000065: HTTP 503 {
+chakasho-dina:10000637: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -27,16 +27,8 @@ ritafoods:10000065: HTTP 503 {
   }
 }
 
-2026-12-26 model=gemini-3.5-flash-lite 新規4件 / 対象6件
-kouragumi:10000477: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-plywood:10022493: HTTP 503 {
+2026-12-27 model=gemini-3.5-flash-lite 新規4件 / 対象5件
+masuyone:10000975: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -47,46 +39,46 @@ plywood:10022493: HTTP 503 {
 
 [food] 30件
 [beauty] 30件
-[appliances] 30件
+[appliances] 29件
 [interior] 30件
 [daily] 30件
 [baby] 30件
-[budget] 総合598件中 43件が条件に一致
+[budget] 総合598件中 37件が条件に一致
 [gemini] キーの確認: OK（gemini-3.5-flash-lite）
-[names] 短い名前 新規56件 / 対象63件
+[names] 短い名前 新規41件 / 対象66件
 [furusato:meat] 30件
 [furusato:seafood] 30件
 [furusato:rice] 30件
 [furusato:fruit] 30件
 [furusato:sweets] 30件
 [furusato:daily] 30件
-[names] 短い名前 新規34件 / 対象35件
+[names] 短い名前 新規10件 / 対象10件
 [furusato] 69ページ
 [story] 素材 3件
 生成完了: /home/runner/work/sidejob/sidejob/public（失敗ジャンル 0件）
-[shorts] 作り：ポップ（らんくまのランキング）／声：ずんだもん
-[shorts] shorts/2026-12-26-agete.mp4 60秒 楽天で買ってよかった
-福袋あげてけ
-[shorts] shorts/2026-12-26-agete-budget.mp4 59秒 楽天でレビュー1000件超え
-1000円台の神商品7選
-[shorts] shorts/2026-12-26-agete-furu.mp4 60秒 年内に間に合う
-ふるさと納税駆け込み7選
-[shorts] 前の日の動画を9本持ち越し（公開に12本）
+[shorts] 作り：マガジン（写真と明朝体の特集ページ）／声：冥鳴ひまり
+[shorts] shorts/2026-12-27-hitori.mp4 37秒 一人暮らしの
+便利グッズTOP3
+[shorts] shorts/2026-12-27-budget.mp4 31秒 1000円台・送料無料
+売れ筋TOP3
+[shorts] shorts/2026-12-27-agete-furu.mp4 60秒 最後の駆け込み
+ふるさと納税返礼品7選
+[shorts] 前の日の動画を12本持ち越し（公開に15本）
 [shorts] 動画 3本
 [room] car 1ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 2ページ目: 取得失敗 HTTP Error 400: Bad Request
 [room] car 3ページ目: 取得失敗 HTTP Error 400: Bad Request
-[room] 追加の候補: food 60件・beauty 60件・appliances 60件・interior 60件・daily 60件・baby 60件・sweets 88件・bag 90件・kitchen 90件・pet 90件・mens 89件・pc 88件・car 0件・outdoor 90件・liquor 90件
-[room] 説明を取って紹介文を作成: 33/53件（検索の失敗 0件・説明なし 16件・残りは紹介文の検査で不採用）
-[room] 説明を取って紹介文を作成: 6/9件（検索の失敗 0件・説明なし 1件・残りは紹介文の検査で不採用）
+[room] 追加の候補: food 60件・beauty 60件・appliances 59件・interior 60件・daily 60件・baby 60件・sweets 90件・bag 88件・kitchen 90件・pet 90件・mens 90件・pc 90件・car 0件・outdoor 90件・liquor 90件
+[room] 説明を取って紹介文を作成: 32/54件（検索の失敗 0件・説明なし 19件・残りは紹介文の検査で不採用）
+[room] 説明を取って紹介文を作成: 7/9件（検索の失敗 0件・説明なし 1件・残りは紹介文の検査で不採用）
 [room] 高めの品 3件
-[room] 男性向け 2件
-[room] 今日の動画の商品 0件・1000円台 1件・ほかのジャンル 24件・ふるさと納税 0件
+[room] 男性向け 4件
+[room] 今日の動画の商品 3件・1000円台 0件・ほかのジャンル 22件・ふるさと納税 0件
 [room] 投稿リスト 25件
 [threads] 投稿 6本
 [pinterest] RSS に 3件追加
 [sns] Instagram 予約表に 5件追加
-[sns] Threads・Instagram 計画 6件
-[names] 短い名前 新規24件 / 対象25件
+[sns] Threads・Instagram 計画 7件
+[names] 短い名前 新規9件 / 対象13件
 [replies] 質問 43件
-[report] テーマ 4件
+[report] テーマ 3件
