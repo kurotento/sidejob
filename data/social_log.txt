@@ -18,3 +18,9 @@
 12/27 17:30 short: 予約（API JvmC7VVO8Jw） / 539文字
 12/27 19:00 short: 予約（API UE7sdJW_T2k） / 787文字
 12/27 20:30 short: 予約（API UARfyKTCTGo） / 442文字
+--- 20:54 予約処理[x]: 空き枠 10 / 未予約 2
+12/27 21:00 alert: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+12/27 21:10 weekly: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+--- 20:54 予約処理[threads]: 空き枠 9 / 未予約 0
+--- 20:54 予約処理[instagram]: 空き枠 10 / 未予約 0
+--- 20:54 予約処理[youtube]: API / 未予約 0
