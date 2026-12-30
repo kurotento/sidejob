@@ -1,1 +1,18 @@
 2026-12-31 計画 6件（セール判定: なし / 残り枠 3 / 候補 56）
+--- 07:25 予約処理[x]: 空き枠 10 / 未予約 6
+09:00 risers: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+12/31 12:15 alert: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+13:30 single: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+18:00 budget: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+12/31 20:30 video: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+12/31 21:00 alert: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+--- 07:25 予約処理[threads]: 空き枠 10 / 未予約 4
+12/31 12:15 threads: 予約（返信つき） / 186文字
+12/31 19:00 threads: 予約（返信つき） / 238文字
+12/31 20:15 video: 予約 / 165文字
+12/31 21:30 threads: 予約（返信つき） / 148文字
+--- 07:25 予約処理[instagram]: 空き枠 10 / 未予約 0
+--- 07:25 予約処理[youtube]: API / 未予約 3
+12/31 17:30 short: 予約（API GJDTrBaPH28） / 496文字
+12/31 19:00 short: 予約（API gOPkVtOK4iI） / 871文字
+12/31 20:30 short: 予約（API sbUBcl3gaao） / 518文字
