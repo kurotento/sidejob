@@ -1,62 +1,66 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "sale": [],
  "posts": [
   {
-   "kind": "event",
+   "kind": "risers",
    "time": "09:00",
-   "due": "2026-12-31T23:16:44.000Z",
-   "text": "楽天 #PR\n今日は毎月1日のワンダフルデー！\nエントリーを忘れずに✍️\n（条件は楽天の公式ページで確認してね）\n👇\nhttps://kurotento.github.io/sidejob/kaimawari-1000yen.html",
-   "image": "",
-   "codes": []
+   "due": "2027-01-01T23:40:18.000Z",
+   "text": "楽天 #PR\n今これ急に売れてる📈\n1️⃣新春グルメ福袋 6,390円（18位UP）\n2️⃣リファカラットレイ 15,800円（18位UP）\n3️⃣トゥヴェール ナノエマルジョン 3,610円（16位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#新春グルメ福袋 #リファカラットレイ #トゥヴェール",
+   "image": "https://kurotento.github.io/sidejob/social/2027-01-02-00-risers.png",
+   "codes": [
+    "matsuya:10000460",
+    "ntvshop:10008341",
+    "tvert:10000064"
+   ]
   },
   {
    "kind": "alert",
-   "time": "01/01 12:15",
-   "due": "2027-01-01T02:54:12.000Z",
-   "text": "楽天 #PR\n寄付1万円で何kg届く？\n\n干物 詰め合わせ セット\n寄付額7,000円〜\n寄付1万円あたり、約2.1キロ。静岡県沼津市の返礼品で\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff222038-numazu%2Fyamayoshi01-p%2F&link_type=hybrid_url\n#ふるさと納税 #ふるさと納税返礼品 #コスパ #楽天ふるさと納税",
+   "time": "01/02 12:15",
+   "due": "2027-01-02T02:58:51.000Z",
+   "text": "楽天 #PR\n買う前に見ておきたいポイント\n\n【チェック3】電気毛布 掛け敷き 洗える 電気ブランケット\n8,900円〜\n敷いても掛けても使えるもの\n👇\nhttps://hb.afl.rakuten.co.jp/ichiba/59f8cdbc.19b6dd93.59f8cdbd.627f207f/_RTLink159538?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmpowjapan%2Fgfeb013000%2F&link_type=hybrid_url\n#電気毛布 #選び方 #買う前に #楽天購入品",
    "image": "",
    "video": "",
    "codes": []
   },
   {
-   "kind": "risers",
+   "kind": "single",
    "time": "13:30",
-   "due": "2027-01-01T04:52:15.000Z",
-   "text": "楽天 #PR\n昨日からぐんぐん順位が上がってる\n1️⃣パンパース オムツ さらさらケア パンツ（27位UP）\n2️⃣白米 無洗米 和の輝き ブレンド米 10kg 15k…（16位UP）\n3️⃣グーン ぐんぐん吸収パンツ ディズニー プリンセス…（16位UP）\n👇\nhttps://kurotento.github.io/sidejob/\n#パンパース #白米 #グーン",
-   "image": "https://kurotento.github.io/sidejob/social/2027-01-01-01-risers.png",
+   "due": "2027-01-02T05:19:27.000Z",
+   "text": "楽天 #PR\n昨日から18位も上がってる📈\n\nジョージ ジェンセン ダマスク エジプト ティータオル\n1,900円、送料無料！（★4.7）\nジョージ ジェンセン ダマスクのエジプト ティータオルは、綿100%で作られた厚手で大判なキッチンクロスだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-scope-10005932.html\n#ティータオル",
+   "image": "https://kurotento.github.io/sidejob/social/2027-01-02-01-single.jpg",
    "codes": [
-    "netbaby:10028658",
-    "irisplaza-r:10170526",
-    "netbaby:10027922"
+    "scope:10005932"
    ]
   },
   {
-   "kind": "single",
+   "kind": "budget",
    "time": "18:00",
-   "due": "2027-01-01T09:26:19.000Z",
-   "text": "楽天 #PR\nこれ1000円台なのに送料無料\n\nカラコン 明日花キララ フルーリー ワンデー 度あり 度なし ナチュラル 盛れる…\n1,485円、送料無料！\n明日花キララがイメージモデルを務める1日使い捨て仕様のカラーコンタクトレンズだよ。\n👇\nhttps://kurotento.github.io/sidejob/item-sophieandbranca-10000325.html\n#モカダークブラウン",
-   "image": "https://kurotento.github.io/sidejob/social/2027-01-01-02-single.jpg",
+   "due": "2027-01-02T09:10:53.000Z",
+   "text": "楽天 #PR\n買い回りの1店舗に使える1000円台\n1️⃣裏起毛 パンツ レディース ワイドパンツ… 1,990円（送料無料）\n2️⃣フレアパンツ レディース 裏起毛パンツ…（送料無料）\n3️⃣デニム パンツ 裏起毛 デニムパンツ レ… 1,999円（送料無料）\n📌くわしくはプロフィールのリンクから\n#フレアパンツ",
+   "image": "https://kurotento.github.io/sidejob/social/2027-01-02-02-budget.png",
    "codes": [
-    "sophieandbranca:10000325"
+    "darkangel:10034443",
+    "darkangel:10036320",
+    "darkangel:10029345"
    ]
   },
   {
    "kind": "alert",
-   "time": "01/01 21:00",
-   "due": "2027-01-01T11:53:31.000Z",
-   "text": "楽天 #PR\nふるさと納税の人気返礼品も楽天ROOMで一覧にしてるよ🎁\nレビューが多い定番を中心に\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
+   "time": "01/02 21:00",
+   "due": "2027-01-02T11:50:52.000Z",
+   "text": "楽天 #PR\n楽天ROOMを更新したよ✨\n今日ランキングに入っていたものを追加しました\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#楽天ROOM #楽天ルーム #買い回り",
    "image": "",
    "video": "",
    "codes": []
   },
   {
    "kind": "video",
-   "time": "01/01 20:30",
-   "due": "2027-01-01T12:46:58.000Z",
-   "text": "楽天 #PR\n🎬ふるさと納税クイズ 1万円で何kg届く？【1/1】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#ふるさと納税 #ふるさと納税返礼品 #コスパ #楽天ふるさと納税",
+   "time": "01/02 20:30",
+   "due": "2027-01-02T12:39:39.000Z",
+   "text": "楽天 #PR\n🎬電気毛布を買う前に チェック3つ【1/2】\nらんくまが30秒で紹介するよ\n👇\nhttps://room.rakuten.co.jp/room_92556e8f2c/items\n#電気毛布 #選び方 #買う前に #楽天購入品",
    "image": "",
-   "video": "https://kurotento.github.io/sidejob/shorts/2027-01-01-furusato-qty.mp4",
+   "video": "https://kurotento.github.io/sidejob/shorts/2027-01-02-check.mp4",
    "codes": []
   }
  ]
