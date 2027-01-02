@@ -16,3 +16,8 @@
 01/02 17:30 short: 予約（API QboVDXltQvQ） / 538文字
 01/02 19:00 short: 予約（API U0FLOclAsUk） / 770文字
 01/02 20:30 short: 予約（API mgRBT-xQQok） / 502文字
+--- 21:25 予約処理[x]: 空き枠 10 / 未予約 1
+01/02 20:30 video: 失敗 Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
+--- 21:25 予約処理[threads]: 空き枠 9 / 未予約 0
+--- 21:25 予約処理[instagram]: 空き枠 10 / 未予約 0
+--- 21:25 予約処理[youtube]: API / 未予約 0
